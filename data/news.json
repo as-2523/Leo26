@@ -1,5 +1,65 @@
 [
   {
+    "id": "ndead709545",
+    "headline": "Jensen Huang is back, but his departure exposed something about the AI trade",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-28T12:00:00+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-back-departure-exposed-120000990.html?.tsrc=rss"
+  },
+  {
+    "id": "n673a660a4e",
+    "headline": "CoreWeave Can Borrow at About 7% Against Meta\u2019s Contract. Its Unsecured Bonds Yield Nearly 18%",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-28T11:19:11+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-can-borrow-at-about-7-against-metas-contract-its-unsecured-bonds-yield-nearly-18?ref=yahoofinance&tlnk=yf-261128-87q8f2mq&.tsrc=rss"
+  },
+  {
+    "id": "nf2ca496257",
+    "headline": "CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-27T18:30:08+00:00",
+    "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63685963/coreweave-wall-street-loan-bankruptcy?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+    "id": "n55aa93447d",
+    "headline": "Target $140 Entries, $240 Exits After Ken Griffin and Citadel\u2019s Distressed Bloom Energy Buy",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-11-27T17:45:02+00:00",
+    "url": "https://247wallst.com/investing/2026/11/27/target-140-entries-240-exits-after-ken-griffin-and-citadels-distressed-bloom-energy-buy/?.tsrc=rss"
+  },
+  {
+    "id": "n268e6f3687",
+    "headline": "Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-27T17:23:27+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-coreweave-face-u-restrictions-172327378.html?.tsrc=rss"
+  },
+  {
+    "id": "n80415799a0",
+    "headline": "CoreWeave Default Insurance Costs Hit Record 15.34% Amid AI Debt Fears",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-27T17:10:55+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-default-insurance-costs-hit-171055522.html?.tsrc=rss"
+  },
+  {
     "id": "n926e06b196",
     "headline": "Bloom Energy Corporation (BE) is Positioned for Margin Expansion",
     "source": "Yahoo Finance",
@@ -438,65 +498,5 @@
     ],
     "ts": "2026-11-24T16:49:38+00:00",
     "url": "https://www.tikr.com/blog/the-bank-of-nvidia-is-back-says-cnbcs-david-faber-its-investments-rose-from-7-billion-to-110-billion?ref=yahoofinance&tlnk=yf-261124-hfqgvgp4&.tsrc=rss"
-  },
-  {
-    "id": "n7940660a07",
-    "headline": "Midterms provide clarity on data center development: Vistra CEO",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-11-24T15:54:55+00:00",
-    "url": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626/?.tsrc=rss"
-  },
-  {
-    "id": "n32f63ebcb4",
-    "headline": "FuelCell Energy Tumbles 10%, Bloom Energy Sinks 8% as Monday\u2019s AI Power Rally Fades; Plug Power Drops 5%",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-24T15:54:00+00:00",
-    "url": "https://247wallst.com/investing/2026/11/24/fuelcell-energy-tumbles-10-bloom-energy-sinks-8-as-mondays-ai-power-rally-fades-plug-power-drops-5/?.tsrc=rss"
-  },
-  {
-    "id": "n1cede1eb07",
-    "headline": "Why Is Applied Digital Stock Going Up?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-11-24T15:45:48+00:00",
-    "url": "https://www.trefis.com/stock/apld/articles/628619/why-is-applied-digital-stock-going-up/2026-11-24?.tsrc=rss"
-  },
-  {
-    "id": "ndcba534c5e",
-    "headline": "Stocks give back gains as Anthropic dips below IPO price",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-24T15:44:08+00:00",
-    "url": "https://finance.yahoo.com/video/stocks-give-back-gains-as-anthropic-dips-below-ipo-price-154408548.html?.tsrc=rss"
-  },
-  {
-    "id": "nc1435d7132",
-    "headline": "Why Did Bloom Energy Stock Jump Monday?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-24T15:38:09+00:00",
-    "url": "https://www.trefis.com/stock/be/articles/628613/why-did-bloom-energy-stock-jump-monday/2026-11-24?.tsrc=rss"
-  },
-  {
-    "id": "n5f06f3361d",
-    "headline": "What Sent CoreWeave Stock Higher On Monday?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-24T15:38:09+00:00",
-    "url": "https://www.trefis.com/stock/crwv/articles/628618/what-sent-coreweave-stock-higher-on-monday/2026-11-24?.tsrc=rss"
   }
 ]

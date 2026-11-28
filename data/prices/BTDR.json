@@ -1,8 +1,8 @@
 {
   "ticker": "BTDR",
-  "current_price": 3.095,
+  "current_price": 3.1,
   "prev_close": 3.05,
-  "day_change_pct": 1.48,
+  "day_change_pct": 1.64,
   "week_52_high": 20.72,
   "week_52_low": 2.605,
   "history": [
@@ -720,13 +720,13 @@
     },
     {
       "date": "2026-11-27",
-      "open": 3.23,
+      "open": 3.24,
       "high": 3.27,
-      "low": 2.84,
-      "close": 3.095,
-      "volume": 6070101
+      "low": 2.835,
+      "close": 3.1,
+      "volume": 9409800
     }
   ],
-  "as_of": "2026-11-27T16:55:01.877485+00:00",
+  "as_of": "2026-11-28T15:45:41.471420+00:00",
   "stale": false
 }
