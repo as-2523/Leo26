@@ -1,21 +1,6 @@
 {
   "fixtures": [
     {
-      "id": "fx-t7gmth",
-      "teamId": "india-men",
-      "teamName": "India Men",
-      "opponent": "New Zealand",
-      "startTimeUtc": "2026-11-27T22:00:00.000Z",
-      "hasStartTime": true,
-      "format": "Other",
-      "formatLabel": "Unknown",
-      "series": "India tour of New Zealand 2026",
-      "seriesStartUtc": "2026-10-22T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-01T00:00:00.000Z",
-      "venue": "Hagley Oval, Christchurch",
-      "source": "cricapi"
-    },
-    {
       "id": "fx-120z8ri",
       "teamId": "india-a-women",
       "teamName": "India A Women",
@@ -482,9 +467,9 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-27T11:51:34.251Z",
-    "windowStart": "2026-11-27T00:00:00.000Z",
-    "windowEnd": "2027-05-27T00:00:00.000Z",
+    "generatedAt": "2026-11-29T11:37:36.183Z",
+    "windowStart": "2026-11-29T00:00:00.000Z",
+    "windowEnd": "2027-05-29T00:00:00.000Z",
     "sources": [
       {
         "id": "espn",
@@ -500,7 +485,7 @@
       {
         "id": "cricapi",
         "ok": true,
-        "count": 32
+        "count": 31
       },
       {
         "id": "manual",
@@ -511,10 +496,10 @@
     "usedFallback": false,
     "expectedSeries": [
       {
-        "name": "Malaysia Women's T20I Tri-Series, 2026",
-        "startUtc": "2026-01-01T00:00:00.000Z",
-        "endUtc": "2026-11-27T00:00:00.000Z",
-        "sourceUrl": "https://www.espncricinfo.com/search?query=Malaysia%20Women's%20T20I%20Tri-Series%2C%202026"
+        "name": "India tour of New Zealand 2026",
+        "startUtc": "2026-10-22T00:00:00.000Z",
+        "endUtc": "2026-12-01T00:00:00.000Z",
+        "sourceUrl": "https://www.espncricinfo.com/search?query=India%20tour%20of%20New%20Zealand%202026"
       },
       {
         "name": "ACC Men's Asia Cup Rising Stars 2026",
