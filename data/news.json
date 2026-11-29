@@ -1,5 +1,75 @@
 [
   {
+    "id": "n4968c44bc8",
+    "headline": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-29T14:02:34+00:00",
+    "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-neoclouds.html?.tsrc=rss"
+  },
+  {
+    "id": "n508b034f38",
+    "headline": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-29T09:06:31+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-now-faces-tighter-090631054.html?.tsrc=rss"
+  },
+  {
+    "id": "n6045efaa4e",
+    "headline": "George Soros, Cathie Wood and 2 Other Famous Investors Own CoreWeave. Here\u2019s Who Bought and Sold Recently",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-29T08:00:36+00:00",
+    "url": "https://www.tikr.com/blog/george-soros-cathie-wood-and-2-other-famous-investors-own-coreweave-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261129-vg8j35fc&.tsrc=rss"
+  },
+  {
+    "id": "n20de02e258",
+    "headline": "What Does Bloom Energy (BE) Winning A $367 Million Data Center Deal Change?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-11-29T03:13:39+00:00",
+    "url": "https://finance.yahoo.com/energy/articles/does-bloom-energy-winning-367-031339264.html?.tsrc=rss"
+  },
+  {
+    "id": "n33679c4f7d",
+    "headline": "CoreWeave Stock Soared Over 20% When Jensen Huang Returned to Nvidia. Why Nvidia\u2019s CEO Matters So Much for CRWV.",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-28T20:44:29+00:00",
+    "url": "https://www.barchart.com/story/news/9045645/coreweave-stock-soared-over-20-when-jensen-huang-returned-to-nvidia-why-nvidias-ceo-matters-so-much-for-crwv?.tsrc=rss"
+  },
+  {
+    "id": "ne6d4b40b83",
+    "headline": "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-28T17:50:02+00:00",
+    "url": "https://www.fool.com/investing/2026/11/28/coreweave-is-down-40-this-year-is-this-a-once-in-a-lifetime-buying-opportunity/?.tsrc=rss"
+  },
+  {
+    "id": "n1fddd4641e",
+    "headline": "Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here\u2019s the Oracle Number That Matters",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-11-28T15:20:19+00:00",
+    "url": "https://www.tikr.com/blog/bloom-energy-rose-nearly-7-as-ai-stocks-rebounded-heres-the-oracle-number-that-matters?ref=yahoofinance&tlnk=yf-261128-2374mpmc&.tsrc=rss"
+  },
+  {
     "id": "ndead709545",
     "headline": "Jensen Huang is back, but his departure exposed something about the AI trade",
     "source": "Yahoo Finance",
@@ -428,75 +498,5 @@
     ],
     "ts": "2026-11-25T03:53:51+00:00",
     "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-slumps-after-ai-driven-gains-this-analyst-sees-an-attractive-entry-point/cNbHRamR9lQ?.tsrc=rss"
-  },
-  {
-    "id": "ndafb1bddc6",
-    "headline": "Gas Prices Are Weak, but EQT (EQT) Made Our List of Dirt-Cheap Stocks for 2027",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "EQT"
-    ],
-    "ts": "2026-11-24T21:35:08+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/gas-prices-weak-eqt-eqt-213508285.html?.tsrc=rss"
-  },
-  {
-    "id": "n21c306d296",
-    "headline": "Is Vistra (VST) Still Below Fair Value After Data Center Clarity?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-11-24T21:11:26+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-still-below-fair-211126773.html?.tsrc=rss"
-  },
-  {
-    "id": "n839d6a3c40",
-    "headline": "Applied Digital Is Down 33% in a Month. What Will It Take to Get APLD Stock Back to $20?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-11-24T20:02:46+00:00",
-    "url": "https://247wallst.com/investing/2026/11/24/applied-digital-is-down-33-in-a-month-what-will-it-take-to-get-apld-stock-back-to-20/?.tsrc=rss"
-  },
-  {
-    "id": "n4131de71fb",
-    "headline": "What Just Happened To Vistra Stock?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-11-24T18:29:03+00:00",
-    "url": "https://www.trefis.com/stock/vst/articles/628627/what-just-happened-to-vistra-stock-2/2026-11-24?.tsrc=rss"
-  },
-  {
-    "id": "n7851f8adaf",
-    "headline": "Can Applied Digital Stock Double From Here?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-11-24T17:56:49+00:00",
-    "url": "https://www.trefis.com/stock/apld/articles/628276/can-applied-digital-stock-double-from-here/2026-11-24?.tsrc=rss"
-  },
-  {
-    "id": "nea9542473f",
-    "headline": "Bloom Energy is Down 22% Just This Month: Two Wall Street Pros Predict 109% Gains With 2 More $1 Dollar Lower",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-24T17:45:38+00:00",
-    "url": "https://247wallst.com/investing/2026/11/24/bloom-energy-is-down-22-just-this-month-two-wall-street-pros-predict-109-gains-with-2-more-1-dollar-lower/?.tsrc=rss"
-  },
-  {
-    "id": "nf2e6deb24f",
-    "headline": "\u201cThe Bank of Nvidia Is Back,\u201d Says CNBC\u2019s David Faber. Its Investments Rose From $7 Billion to $110 Billion",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-24T16:49:38+00:00",
-    "url": "https://www.tikr.com/blog/the-bank-of-nvidia-is-back-says-cnbcs-david-faber-its-investments-rose-from-7-billion-to-110-billion?ref=yahoofinance&tlnk=yf-261124-hfqgvgp4&.tsrc=rss"
   }
 ]
