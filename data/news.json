@@ -1,5 +1,125 @@
 [
   {
+    "id": "nc2ef802f94",
+    "headline": "Why Bloom Energy Stock Popped Today",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-11-30T18:28:49+00:00",
+    "url": "https://www.fool.com/investing/2026/11/30/why-bloom-energy-stock-popped-today/?.tsrc=rss"
+  },
+  {
+    "id": "na119fefc5d",
+    "headline": "CoreWeave Stocks Jump 8.36% as Neocloud Shares Rebound From AI Selloff",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-30T18:20:44+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-jump-8-36-182044868.html?.tsrc=rss"
+  },
+  {
+    "id": "nd7ab15df97",
+    "headline": "Raised EBITDA Outlook Might Change The Case For Investing In Vistra Stock (VST)",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-11-30T18:08:59+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/raised-ebitda-outlook-might-change-180859932.html?.tsrc=rss"
+  },
+  {
+    "id": "n66a598752f",
+    "headline": "Did Earnings Report Focus Just Shift Morgan Stanley (MS) Investment Narrative?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-30T18:08:30+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-report-focus-just-180830904.html?.tsrc=rss"
+  },
+  {
+    "id": "n9638d9fc94",
+    "headline": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-30T17:36:53+00:00",
+    "url": "https://finance.yahoo.com/video/coreweave-kicks-off-sale-4-173653103.html?.tsrc=rss"
+  },
+  {
+    "id": "na10e918081",
+    "headline": "CoreWeave launches $4.3B leveraged loan to finance GPUs",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-30T16:36:46+00:00",
+    "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus?.tsrc=rss"
+  },
+  {
+    "id": "n3fa6d959ac",
+    "headline": "CoreWeave Reportedly Launches $4.3B Loan Sale To Finance Nvidia GPUs",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-11-30T16:15:39+00:00",
+    "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-reportedly-launches-4-3-b-loan-sale-to-finance-nvidia-gp-us/cNR4kvbR985?.tsrc=rss"
+  },
+  {
+    "id": "n0db8e88103",
+    "headline": "Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce.",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-11-30T15:46:00+00:00",
+    "url": "https://finance.yahoo.com/m/7a26c2a7-fce6-3790-ba72-131fa4595479/bloom-energy-stock-is-on-sale.html?.tsrc=rss"
+  },
+  {
+    "id": "ncc647c8123",
+    "headline": "Does Friday's Gain Matter For Bloom Energy Stock?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-11-30T14:56:20+00:00",
+    "url": "https://www.trefis.com/stock/be/articles/629778/does-friday-s-gain-matter-for-bloom-energy-stock/2026-11-30?.tsrc=rss"
+  },
+  {
+    "id": "n05fe89b70c",
+    "headline": "Should Exelon Holders Look At Vistra Instead?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-11-30T12:51:14+00:00",
+    "url": "https://www.trefis.com/stock/exc/articles/629593/should-exelon-holders-look-at-vistra-instead/2026-11-30?.tsrc=rss"
+  },
+  {
+    "id": "na4596b7b48",
+    "headline": "3 Stocks Up More Than 20% This Year That I Think Are Still Buys",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-11-30T08:47:02+00:00",
+    "url": "https://www.fool.com/investing/2026/11/30/3-stocks-up-more-than-20-this-year-that-i-think-are-still-buys/?.tsrc=rss"
+  },
+  {
+    "id": "n24dc7c701f",
+    "headline": "Plugging Into the Trillion-Dollar AI Real Estate Boom",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-11-29T15:10:00+00:00",
+    "url": "https://www.marketbeat.com/articles/plugging-into-the-trillion-dollar-ai-real-estate-boom/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  {
     "id": "n4968c44bc8",
     "headline": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
     "source": "Yahoo Finance",
@@ -378,125 +498,5 @@
     ],
     "ts": "2026-11-25T16:29:22+00:00",
     "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-coreweave-face-stark-warning-162922864.html?.tsrc=rss"
-  },
-  {
-    "id": "nbed76239d3",
-    "headline": "CoreWeave bonds plunge as 2031 yield surges to 17.91%; Shares drop 10%",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-25T16:07:49+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-bonds-plunge-2031-yield-160749981.html?.tsrc=rss"
-  },
-  {
-    "id": "nf66aa3260e",
-    "headline": "Bloom Energy Tumbles 11% Despite Morgan Stanley Reiterating $335 Target; FuelCell Energy Drops 7%, Plug Power Falls 6%",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-25T15:55:37+00:00",
-    "url": "https://247wallst.com/investing/2026/11/25/bloom-energy-tumbles-11-despite-morgan-stanley-reiterating-335-target-fuelcell-energy-drops-7-plug-power-falls-6/?.tsrc=rss"
-  },
-  {
-    "id": "n0b27633d72",
-    "headline": "CoreWeave's Debt Trades Near 75 Cents on the Dollar",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-25T15:19:23+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweaves-debt-trades-near-75-151923965.html?.tsrc=rss"
-  },
-  {
-    "id": "n007850f2a8",
-    "headline": "Bloom Energy Joins Nashville Firefighters to Support Local Students and Families Ahead of Tennessee-Vanderbilt Matchup",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-25T15:12:00+00:00",
-    "url": "https://finance.yahoo.com/energy/articles/bloom-energy-joins-nashville-firefighters-151200024.html?.tsrc=rss"
-  },
-  {
-    "id": "nd7dd53a6fb",
-    "headline": "Data Center Americas 2027 Announces Industry Leaders from AWS, Google, Microsoft, Oracle, CoreWeave and Applied Digital as Featured Speakers",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-25T14:00:00+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/data-center-americas-2027-announces-140000391.html?.tsrc=rss"
-  },
-  {
-    "id": "n690cc48274",
-    "headline": "Vistra Underperforms Industry in the Past Year: Time to Buy or Wait?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-11-25T13:42:00+00:00",
-    "url": "https://finance.yahoo.com/energy/articles/vistra-underperforms-industry-past-time-134200801.html?.tsrc=rss"
-  },
-  {
-    "id": "n74ad4c15ed",
-    "headline": "Is Trending Stock Vistra Corp. (VST) a Buy Now?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-11-25T13:00:02+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-vistra-corp-vst-130002887.html?.tsrc=rss"
-  },
-  {
-    "id": "ne32371f7e6",
-    "headline": "The Bond Market Is Flashing a Warning on CoreWeave Stock",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-25T12:57:41+00:00",
-    "url": "https://247wallst.com/investing/2026/11/25/the-bond-market-is-flashing-a-warning-on-coreweave-stock/?.tsrc=rss"
-  },
-  {
-    "id": "nad9c54d698",
-    "headline": "What Made Applied Digital Stock Fall?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-11-25T11:40:41+00:00",
-    "url": "https://www.trefis.com/stock/apld/articles/628984/what-made-applied-digital-stock-fall/2026-11-25?.tsrc=rss"
-  },
-  {
-    "id": "nd90e481abc",
-    "headline": "\u201cThe Bank of NVIDIA\u201d Is Back. Applied Digital Is the Real Winner",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-11-25T11:20:37+00:00",
-    "url": "https://www.tikr.com/blog/the-bank-of-nvidia-is-back-applied-digital-is-the-real-winner?ref=yahoofinance&tlnk=yf-261125-ppwv3gxj&.tsrc=rss"
-  },
-  {
-    "id": "n427866e6a7",
-    "headline": "Oklo Sinks 14% in a Week, NuScale Down 19%, as the AI Selloff Hits Nuclear Stocks. Time to Buy?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-25T08:11:00+00:00",
-    "url": "https://www.tikr.com/blog/oklo-sinks-14-in-a-week-nuscale-down-19-as-the-ai-selloff-hits-nuclear-stocks-time-to-buy?ref=yahoofinance&tlnk=yf-261125-qw7frcvg&.tsrc=rss"
-  },
-  {
-    "id": "nf8366c2a1f",
-    "headline": "BE Stock Slumps After AI-Driven Gains: This Analyst Sees \u2018An Attractive Entry Point\u2019",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-25T03:53:51+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-slumps-after-ai-driven-gains-this-analyst-sees-an-attractive-entry-point/cNbHRamR9lQ?.tsrc=rss"
   }
 ]

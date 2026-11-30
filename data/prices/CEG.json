@@ -1,19 +1,11 @@
 {
   "ticker": "CEG",
-  "current_price": 238.1,
-  "prev_close": 235.28,
-  "day_change_pct": 1.2,
+  "current_price": 238.57,
+  "prev_close": 238.1,
+  "day_change_pct": 0.2,
   "week_52_high": 380.78,
   "week_52_low": 228.63,
   "history": [
-    {
-      "date": "2026-07-23",
-      "open": 271.0889,
-      "high": 277.3397,
-      "low": 270.7499,
-      "close": 274.7577,
-      "volume": 2574400
-    },
     {
       "date": "2026-07-24",
       "open": 275.1564,
@@ -725,8 +717,16 @@
       "low": 232.66,
       "close": 238.1,
       "volume": 2585200
+    },
+    {
+      "date": "2026-11-30",
+      "open": 240.6,
+      "high": 241.75,
+      "low": 236.61,
+      "close": 238.57,
+      "volume": 2047254
     }
   ],
-  "as_of": "2026-11-29T15:46:44.670466+00:00",
+  "as_of": "2026-11-30T19:38:20.796139+00:00",
   "stale": false
 }
