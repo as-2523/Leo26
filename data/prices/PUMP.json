@@ -1,19 +1,11 @@
 {
   "ticker": "PUMP",
-  "current_price": 6.715,
-  "prev_close": 6.56,
-  "day_change_pct": 2.36,
+  "current_price": 6.91,
+  "prev_close": 6.81,
+  "day_change_pct": 1.47,
   "week_52_high": 18.5,
   "week_52_low": 5.779,
   "history": [
-    {
-      "date": "2026-07-24",
-      "open": 12.29,
-      "high": 12.405,
-      "low": 11.4,
-      "close": 11.8,
-      "volume": 6567500
-    },
     {
       "date": "2026-07-27",
       "open": 11.35,
@@ -721,12 +713,20 @@
     {
       "date": "2026-11-30",
       "open": 6.65,
-      "high": 6.785,
+      "high": 6.845,
       "low": 6.585,
-      "close": 6.715,
-      "volume": 1897974
+      "close": 6.81,
+      "volume": 6069900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 6.95,
+      "high": 7.18,
+      "low": 6.89,
+      "close": 6.91,
+      "volume": 4346200
     }
   ],
-  "as_of": "2026-11-30T19:38:37.113217+00:00",
+  "as_of": "2026-12-02T03:20:43.028275+00:00",
   "stale": false
 }
