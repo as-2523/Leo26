@@ -1,8 +1,8 @@
 {
   "ticker": "NVDA",
-  "current_price": 138.28,
+  "current_price": 138.81,
   "prev_close": 150.57,
-  "day_change_pct": -8.16,
+  "day_change_pct": -7.81,
   "week_52_high": 243.37,
   "week_52_low": 124.5,
   "history": [
@@ -716,17 +716,17 @@
       "high": 152.33,
       "low": 146.1,
       "close": 150.57,
-      "volume": 264097100
+      "volume": 265504100
     },
     {
       "date": "2026-12-04",
       "open": 140.05,
       "high": 141.18,
-      "low": 137.61,
-      "close": 138.265,
-      "volume": 104493453
+      "low": 136.51,
+      "close": 138.81,
+      "volume": 341870600
     }
   ],
-  "as_of": "2026-12-04T15:13:08.941231+00:00",
+  "as_of": "2026-12-05T15:51:59.759952+00:00",
   "stale": false
 }

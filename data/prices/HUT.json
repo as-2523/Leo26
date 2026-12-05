@@ -1,8 +1,8 @@
 {
   "ticker": "HUT",
-  "current_price": 58.78,
+  "current_price": 59.13,
   "prev_close": 64.25,
-  "day_change_pct": -8.51,
+  "day_change_pct": -7.97,
   "week_52_high": 140.8,
   "week_52_low": 34.18,
   "history": [
@@ -716,17 +716,17 @@
       "high": 67.96,
       "low": 63.9,
       "close": 64.25,
-      "volume": 5642600
+      "volume": 5653600
     },
     {
       "date": "2026-12-04",
       "open": 61.655,
-      "high": 62.05,
-      "low": 58.7601,
-      "close": 58.78,
-      "volume": 1133031
+      "high": 62.09,
+      "low": 58.04,
+      "close": 59.13,
+      "volume": 4223400
     }
   ],
-  "as_of": "2026-12-04T15:13:39.734755+00:00",
+  "as_of": "2026-12-05T15:52:27.454621+00:00",
   "stale": false
 }
