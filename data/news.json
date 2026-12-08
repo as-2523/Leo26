@@ -1,5 +1,155 @@
 [
   {
+    "id": "n4b032e79d6",
+    "headline": "Is CoreWeave\u2019s Debt Panic Finally Cooling?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-08T17:38:00+00:00",
+    "url": "https://finance.yahoo.com/m/1086badb-309b-34f0-a434-7df9e104ec07/is-coreweave%E2%80%99s-debt-panic.html?.tsrc=rss"
+  },
+  {
+    "id": "n486c527b94",
+    "headline": "Cathie Wood Seizes the Dip With a Fresh $3.6 Million CoreWeave Bet",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-08T17:08:46+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-seizes-dip-fresh-170846714.html?.tsrc=rss"
+  },
+  {
+    "id": "n999e0286da",
+    "headline": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-08T16:32:18+00:00",
+    "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-some-oracle-lenders-look-to-sell-slices-of-18-billion-data-center-loans?ref=yahoofinance&tlnk=yf-261208-m599grp6&.tsrc=rss"
+  },
+  {
+    "id": "n3b6946ea49",
+    "headline": "Choosing equity over more debt, CoreWeave raises $3B to continue buildout",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-08T16:14:24+00:00",
+    "url": "https://pitchbook.com/news/articles/choosing-equity-over-more-debt-coreweave-raises-3b-to-continue-buildout?.tsrc=rss"
+  },
+  {
+    "id": "nac3a8c7baf",
+    "headline": "Cathie Wood Added CoreWeave as It Priced a $3 Billion Stock Sale. The Stock Is Up 2% Today but Down 36% This Year. Here\u2019s What It Means for a 65-Year-Old With $100,000 in CoreWeave",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-08T15:53:24+00:00",
+    "url": "https://247wallst.com/investing/2026/12/08/cathie-wood-added-coreweave-as-it-priced-a-3-billion-stock-sale-the-stock-is-up-2-today-but-down-36-this-year-heres-what-it-means-for-a-65-year-old-with-100000-in-coreweave/?.tsrc=rss"
+  },
+  {
+    "id": "n83aedb10d4",
+    "headline": "Applied Digital Halved in 3 Months: This Pro\u2019s Recently Revised Target Predicts 400%+ Gains",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-08T15:45:21+00:00",
+    "url": "https://247wallst.com/investing/2026/12/08/applied-digital-halved-in-3-months-this-pros-recently-revised-target-predicts-400-gains/?.tsrc=rss"
+  },
+  {
+    "id": "n38677eb38d",
+    "headline": "Bond Funding Could Be A Game Changer For Applied Digital Stock (APLD)",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-08T15:12:53+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bond-funding-could-game-changer-151253103.html?.tsrc=rss"
+  },
+  {
+    "id": "n85c287b58c",
+    "headline": "CoreWeave stock surges as massive $9.5 billion financing deal lifts investor hopes",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-08T14:42:37+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stock-surges-massive-9-144237563.html?.tsrc=rss"
+  },
+  {
+    "id": "nc3550c0044",
+    "headline": "Zacks Market Edge Highlights: Sterling Infrastructure, Vertiv, Bloom Energy, Comfort Systems USA and Everus Construction",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-08T14:00:00+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-market-edge-highlights-sterling-140000412.html?.tsrc=rss"
+  },
+  {
+    "id": "n0b60675152",
+    "headline": "Vistra (VST), What Is Behind The Fresh Attention?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-08T12:10:45+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-behind-fresh-attention-121045579.html?.tsrc=rss"
+  },
+  {
+    "id": "nd3fb44d93b",
+    "headline": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-08T02:08:42+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html?.tsrc=rss"
+  },
+  {
+    "id": "n14717fe910",
+    "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-07T23:35:25+00:00",
+    "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss"
+  },
+  {
+    "id": "n977e64e3d3",
+    "headline": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-07T23:20:22+00:00",
+    "url": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss"
+  },
+  {
+    "id": "nf4f7547677",
+    "headline": "Here's the Milestone That Would Change My Mind About Bloom Energy Stock",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-07T22:11:01+00:00",
+    "url": "https://www.fool.com/investing/2026/12/07/here-s-the-milestone-that-would-change-my-mind-about-bloom-energy-stock/?.tsrc=rss"
+  },
+  {
+    "id": "nb725a05766",
+    "headline": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-07T20:43:09+00:00",
+    "url": "https://stocktwits.com/news-articles/markets/equity/ai-data-center-builders-tap-junk-bond-market-for-nearly-7-b/cN5WMIQR9MC?.tsrc=rss"
+  },
+  {
     "id": "n265ba22ecf",
     "headline": "Musk Admits SpaceX Is Short of Compute: \u201cWe Ourselves Desperately Want to Rent.\u201d Good News for CoreWeave",
     "source": "Yahoo Finance",
@@ -348,155 +498,5 @@
     ],
     "ts": "2026-12-04T15:30:26+00:00",
     "url": "https://finance.yahoo.com/markets/stocks/articles/solaris-energy-infrastructure-inc-sei-153026111.html?.tsrc=rss"
-  },
-  {
-    "id": "n74e324f230",
-    "headline": "Applied Digital Stock Down 59% in 6 Months: Buy or Stay Away?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-04T15:22:00+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-stock-down-59-152200592.html?.tsrc=rss"
-  },
-  {
-    "id": "n6daa2d4a13",
-    "headline": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-04T14:43:50+00:00",
-    "url": "https://www.tikr.com/blog/bloom-energy-falls-5-as-openai-revenue-report-revives-ai-fears?ref=yahoofinance&tlnk=yf-261204-52gp5r56&.tsrc=rss"
-  },
-  {
-    "id": "nbf7115e74a",
-    "headline": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-04T14:29:00+00:00",
-    "url": "https://finance.yahoo.com/m/c900ba5f-4537-3ad5-bce7-ca280e59df2f/why-coreweave-and-oracle-are.html?.tsrc=rss"
-  },
-  {
-    "id": "n688c084d2f",
-    "headline": "Microsoft, Oracle, Nvidia, CoreWeave, Anthropic, Veeva, and More Stocks That Explain Today\u2019s Market",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-04T14:15:00+00:00",
-    "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/microsoft%2C-oracle%2C-nvidia%2C.html?.tsrc=rss"
-  },
-  {
-    "id": "nb533423f8c",
-    "headline": "What Is Core Scientific Getting For All That Spending?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-04T13:49:19+00:00",
-    "url": "https://www.trefis.com/stock/corz/articles/631448/core-scientific-spends-far-more-than-it-brings-in/2026-12-04?.tsrc=rss"
-  },
-  {
-    "id": "n7aa67969fb",
-    "headline": "Applied Digital Cratered by 34% in 2026: The Top Active Analyst Prediction Says 335% Gains Await Today\u2019s Buyers",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-04T13:45:15+00:00",
-    "url": "https://247wallst.com/investing/2026/12/04/applied-digital-cratered-by-34-in-2026-the-top-active-analyst-prediction-says-335-gains-await-todays-buyers/?.tsrc=rss"
-  },
-  {
-    "id": "n40885a787c",
-    "headline": "Texas\u2019 Data Center Boom Faces a Roadblock\u2014But These 2 Power Stocks Have Options",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-04T13:45:00+00:00",
-    "url": "https://www.marketbeat.com/articles/texas-data-center-boom-faces-a-roadblockbut-these-2-power-stocks-have-options/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
-  },
-  {
-    "id": "nd2ccb487c4",
-    "headline": "Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-04T13:13:41+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-bargain-following-24b-131341546.html?.tsrc=rss"
-  },
-  {
-    "id": "ne9afb3e565",
-    "headline": "What Would A Texas Data Center Slowdown Do To Vistra Stock?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-04T12:44:28+00:00",
-    "url": "https://www.trefis.com/stock/vst/articles/631386/what-would-a-texas-data-center-slowdown-do-to-vistra-stock/2026-12-04?.tsrc=rss"
-  },
-  {
-    "id": "n3d15a5f435",
-    "headline": "Why Has Bloom Energy Stock Gone Up?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-04T12:31:44+00:00",
-    "url": "https://www.trefis.com/stock/be/articles/631370/why-has-bloom-energy-stock-gone-up/2026-12-04?.tsrc=rss"
-  },
-  {
-    "id": "nd28a170969",
-    "headline": "George Soros, David Tepper and 2 Other Famous Investors Own Vistra. Here\u2019s Who Sold Recently",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-04T12:19:33+00:00",
-    "url": "https://www.tikr.com/blog/george-soros-david-tepper-and-2-other-famous-investors-own-vistra-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-3fwg789c&.tsrc=rss"
-  },
-  {
-    "id": "na7dbb2953c",
-    "headline": "What Has CoreWeave Stock's Fall Really Changed?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-04T12:19:13+00:00",
-    "url": "https://www.trefis.com/stock/crwv/articles/631361/what-has-coreweave-stock-s-fall-really-changed/2026-12-04?.tsrc=rss"
-  },
-  {
-    "id": "n0d532cdad1",
-    "headline": "CoreWeave Stock Rallies. Cheaper Debt Is Giving Its AI Expansion a Boost",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-04T12:04:14+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stock-rallies-cheaper-debt-120414746.html?.tsrc=rss"
-  },
-  {
-    "id": "n1755e227f8",
-    "headline": "Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-04T11:13:17+00:00",
-    "url": "https://www.trefis.com/stock/be/articles/631258/bloom-energy-rose-38-fold-next-nvidia-or-super-micro/2026-12-04?.tsrc=rss"
-  },
-  {
-    "id": "n9feb2e7670",
-    "headline": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-04T06:14:00+00:00",
-    "url": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html?.tsrc=rss"
   }
 ]

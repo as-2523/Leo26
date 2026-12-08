@@ -1,19 +1,11 @@
 {
   "ticker": "GLXY",
-  "current_price": 9.9082,
-  "prev_close": 10.36,
-  "day_change_pct": -4.36,
+  "current_price": 9.81,
+  "prev_close": 9.91,
+  "day_change_pct": -1.01,
   "week_52_high": 36.1,
-  "week_52_low": 9.79,
+  "week_52_low": 9.5389,
   "history": [
-    {
-      "date": "2026-07-31",
-      "open": 22.495,
-      "high": 22.495,
-      "low": 20.39,
-      "close": 21.01,
-      "volume": 5319600
-    },
     {
       "date": "2026-08-03",
       "open": 20.43,
@@ -716,17 +708,25 @@
       "high": 11.46,
       "low": 10.305,
       "close": 10.36,
-      "volume": 12188300
+      "volume": 12315700
     },
     {
       "date": "2026-12-07",
       "open": 10.3,
       "high": 10.5,
       "low": 9.79,
-      "close": 9.9082,
-      "volume": 5861374
+      "close": 9.91,
+      "volume": 7879700
+    },
+    {
+      "date": "2026-12-08",
+      "open": 10.31,
+      "high": 10.3683,
+      "low": 9.5389,
+      "close": 9.81,
+      "volume": 4781026
     }
   ],
-  "as_of": "2026-12-07T20:03:41.945806+00:00",
+  "as_of": "2026-12-08T18:56:31.354374+00:00",
   "stale": false
 }
