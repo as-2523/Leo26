@@ -1,51 +1,6 @@
 {
   "fixtures": [
     {
-      "id": "fx-1awdpao",
-      "teamId": "india-a-women",
-      "teamName": "India A Women",
-      "opponent": "England A Women",
-      "startTimeUtc": "2026-12-08T03:30:00.000Z",
-      "hasStartTime": true,
-      "format": "Other",
-      "formatLabel": "Unknown",
-      "series": "England A Women tour of India 2026",
-      "seriesStartUtc": "2026-11-30T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-22T00:00:00.000Z",
-      "venue": "Wankhede Stadium, Mumbai",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-1hvg2rz",
-      "teamId": "india-a-men",
-      "teamName": "India A Men",
-      "opponent": "Nepal",
-      "startTimeUtc": "2026-12-09T04:15:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "India A tour of Nepal, 2026",
-      "seriesStartUtc": "2026-12-09T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-13T00:00:00.000Z",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-1w0tghu",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "South Africa Women",
-      "startTimeUtc": "2026-12-09T08:00:00.000Z",
-      "hasStartTime": true,
-      "format": "Other",
-      "formatLabel": "Unknown",
-      "series": "India Women tour of South Africa, 2026",
-      "seriesStartUtc": "2026-12-09T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-30T00:00:00.000Z",
-      "venue": "St George's Park, Gqeberha",
-      "source": "cricapi"
-    },
-    {
       "id": "fx-1id3jc8",
       "teamId": "india-a-men",
       "teamName": "India A Men",
@@ -54,7 +9,7 @@
       "hasStartTime": true,
       "format": "T20",
       "formatLabel": "t20",
-      "series": "India A tour of Nepal, 2026",
+      "series": "India A tour of Nepal, 2026 (Postponed)",
       "seriesStartUtc": "2026-12-09T00:00:00.000Z",
       "seriesEndUtc": "2026-12-13T00:00:00.000Z",
       "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
@@ -72,7 +27,7 @@
       "series": "England A Women tour of India 2026",
       "seriesStartUtc": "2026-11-30T00:00:00.000Z",
       "seriesEndUtc": "2026-12-22T00:00:00.000Z",
-      "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+      "venue": "Wankhede Stadium, Mumbai",
       "source": "cricapi"
     },
     {
@@ -84,7 +39,7 @@
       "hasStartTime": true,
       "format": "T20",
       "formatLabel": "t20",
-      "series": "India A tour of Nepal, 2026",
+      "series": "India A tour of Nepal, 2026 (Postponed)",
       "seriesStartUtc": "2026-12-09T00:00:00.000Z",
       "seriesEndUtc": "2026-12-13T00:00:00.000Z",
       "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
@@ -117,7 +72,7 @@
       "series": "England A Women tour of India 2026",
       "seriesStartUtc": "2026-11-30T00:00:00.000Z",
       "seriesEndUtc": "2026-12-22T00:00:00.000Z",
-      "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+      "venue": "Wankhede Stadium, Mumbai",
       "source": "cricapi"
     },
     {
@@ -162,7 +117,7 @@
       "series": "England A Women tour of India 2026",
       "seriesStartUtc": "2026-11-30T00:00:00.000Z",
       "seriesEndUtc": "2026-12-22T00:00:00.000Z",
-      "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+      "venue": "Wankhede Stadium, Mumbai",
       "source": "cricapi"
     },
     {
@@ -497,9 +452,9 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T12:49:25.064Z",
-    "windowStart": "2026-12-07T00:00:00.000Z",
-    "windowEnd": "2027-06-07T00:00:00.000Z",
+    "generatedAt": "2026-12-09T16:02:14.768Z",
+    "windowStart": "2026-12-09T00:00:00.000Z",
+    "windowEnd": "2027-06-09T00:00:00.000Z",
     "sources": [
       {
         "id": "espn",
@@ -515,7 +470,7 @@
       {
         "id": "cricapi",
         "ok": true,
-        "count": 33
+        "count": 30
       },
       {
         "id": "manual",
@@ -530,6 +485,12 @@
         "startUtc": "2026-11-25T00:00:00.000Z",
         "endUtc": "2026-12-30T00:00:00.000Z",
         "sourceUrl": "https://www.espncricinfo.com/search?query=Indian%20Softball%20Cricket%20League%202026"
+      },
+      {
+        "name": "ACC Women's U19 Asia Cup 2026",
+        "startUtc": "2026-12-11T00:00:00.000Z",
+        "endUtc": "2026-12-20T00:00:00.000Z",
+        "sourceUrl": "https://www.espncricinfo.com/search?query=ACC%20Women's%20U19%20Asia%20Cup%202026"
       },
       {
         "name": "ICC Under 19 Women's T20 World Cup 2027",
