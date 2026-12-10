@@ -1,5 +1,165 @@
 [
   {
+    "id": "n76d03dfcf8",
+    "headline": "Nvidia sends warning on CoreWeave stock after Bank of America nod",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-10T22:33:00+00:00",
+    "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss"
+  },
+  {
+    "id": "n07742861b4",
+    "headline": "2 Customers Made Up 69% of Bloom Energy's Revenue Last Quarter. Is That a Warning Sign or a Moat?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-10T22:05:02+00:00",
+    "url": "https://www.fool.com/investing/2026/12/10/2-customers-made-up-69-of-bloom-energys-revenue-last-quarter-is-that-a-warning-sign-or-a-moat/?.tsrc=rss"
+  },
+  {
+    "id": "n1229f33c71",
+    "headline": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble \u201cSecuring Land and Power\u201d",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-10T21:42:17+00:00",
+    "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46&.tsrc=rss"
+  },
+  {
+    "id": "n4103345cc9",
+    "headline": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-10T20:46:33+00:00",
+    "url": "https://www.tikr.com/blog/riot-platforms-falls-5-mara-down-7-as-bitcoin-slips-below-50000-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261210-vqhf9qj6&.tsrc=rss"
+  },
+  {
+    "id": "n1ccc267f17",
+    "headline": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-10T20:35:27+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss"
+  },
+  {
+    "id": "n68a3fdae24",
+    "headline": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds \u201cThe Most Endangered\u201d",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-10T20:16:09+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-sinks-5-as-nvidia-flags-neocloud-financing-delays-cramer-calls-neoclouds-the-most-endangered?ref=yahoofinance&tlnk=yf-261210-7r2gjfwf&.tsrc=rss"
+  },
+  {
+    "id": "nca5a4a621f",
+    "headline": "Bloom Energy Slides 6% as the AI Trade Unravels, but the Fuel Cell Maker Has Still More Than Doubled This Year",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-10T19:53:36+00:00",
+    "url": "https://247wallst.com/investing/2026/12/10/bloom-energy-slides-6-as-the-ai-trade-unravels-but-the-fuel-cell-maker-has-still-more-than-doubled-this-year/?.tsrc=rss"
+  },
+  {
+    "id": "n22701c35f2",
+    "headline": "Elon Musk Just Warned That AI Data Center Money Is Running Out. Are Nebius and CoreWeave Stocks in Trouble?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-10T19:22:39+00:00",
+    "url": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/?.tsrc=rss"
+  },
+  {
+    "id": "nf6fe709dbc",
+    "headline": "Bloom Energy Stocks Fall 3.42% While Trading Triple GuruFocus Fair Value",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-10T18:57:21+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stocks-fall-3-185721506.html?.tsrc=rss"
+  },
+  {
+    "id": "n1ac18da748",
+    "headline": "What Must Be True To Buy Vistra Stock Now?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-10T16:16:47+00:00",
+    "url": "https://www.trefis.com/stock/vst/articles/633573/what-must-be-true-to-buy-vistra-stock-now/2026-12-10?.tsrc=rss"
+  },
+  {
+    "id": "nbc37d3e709",
+    "headline": "Is Solaris Energy Spending Too Much?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SEI"
+    ],
+    "ts": "2026-12-10T15:37:18+00:00",
+    "url": "https://www.trefis.com/stock/sei/articles/632511/is-solaris-energy-spending-too-much/2026-12-10?.tsrc=rss"
+  },
+  {
+    "id": "n244a543f02",
+    "headline": "SpaceX Sees \u201cLine of Sight\u201d to 10GW. Bloom Energy Has 4.3 Gigawatts Riding on It",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-10T15:07:40+00:00",
+    "url": "https://www.tikr.com/blog/spacex-sees-line-of-sight-to-10gw-bloom-energy-has-4-3-gigawatts-riding-on-it?ref=yahoofinance&tlnk=yf-261210-8699qcfw&.tsrc=rss"
+  },
+  {
+    "id": "nda3927f210",
+    "headline": "How Much Lower Could Applied Digital Stock Go?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-10T12:28:37+00:00",
+    "url": "https://www.trefis.com/stock/apld/articles/633536/how-much-lower-could-applied-digital-stock-go/2026-12-10?.tsrc=rss"
+  },
+  {
+    "id": "n3b9bfb6e44",
+    "headline": "Is Applied Digital (APLD) Undervalued As Its $1.49b Debt Deal Tests Funding Risk?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-10T10:09:59+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-undervalued-1-100959528.html?.tsrc=rss"
+  },
+  {
+    "id": "n57590fdfeb",
+    "headline": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-10T08:00:00+00:00",
+    "url": "https://finance.yahoo.com/technology/articles/much-does-build-data-center-080000400.html?.tsrc=rss"
+  },
+  {
+    "id": "n9cc907d93a",
+    "headline": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-10T07:35:47+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss"
+  },
+  {
     "id": "n0cc7fec5d9",
     "headline": "3 AI Stocks With Revenue Growth Over 20%",
     "source": "Yahoo Finance",
@@ -28,6 +188,16 @@
     ],
     "ts": "2026-12-09T19:06:15+00:00",
     "url": "https://finance.yahoo.com/markets/stocks/articles/jane-street-buffett-neocloud-crisis-190615403.html?.tsrc=rss"
+  },
+  {
+    "id": "ne892021d29",
+    "headline": "Needham sees about 4 GW of neocloud capacity coming online in 2027, keeps ratings unchanged",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-09T18:59:37+00:00",
+    "url": "https://blockspace.media/insight/needham-neocloud-capacity-forecast/?.tsrc=rss"
   },
   {
     "id": "n23b3c57d1c",
@@ -328,175 +498,5 @@
     ],
     "ts": "2026-12-07T23:20:22+00:00",
     "url": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss"
-  },
-  {
-    "id": "nf4f7547677",
-    "headline": "Here's the Milestone That Would Change My Mind About Bloom Energy Stock",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-07T22:11:01+00:00",
-    "url": "https://www.fool.com/investing/2026/12/07/here-s-the-milestone-that-would-change-my-mind-about-bloom-energy-stock/?.tsrc=rss"
-  },
-  {
-    "id": "nb725a05766",
-    "headline": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-07T20:43:09+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/ai-data-center-builders-tap-junk-bond-market-for-nearly-7-b/cN5WMIQR9MC?.tsrc=rss"
-  },
-  {
-    "id": "n265ba22ecf",
-    "headline": "Musk Admits SpaceX Is Short of Compute: \u201cWe Ourselves Desperately Want to Rent.\u201d Good News for CoreWeave",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-07T19:37:24+00:00",
-    "url": "https://www.tikr.com/blog/musk-admits-spacex-is-short-of-compute-we-ourselves-desperately-want-to-rent-good-news-for-coreweave?ref=yahoofinance&tlnk=yf-261207-6gxx9rxm&.tsrc=rss"
-  },
-  {
-    "id": "n8d1980410b",
-    "headline": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-07T19:06:50+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-drops-tesla-nvidia-rout-190650740.html?.tsrc=rss"
-  },
-  {
-    "id": "n89cf745e46",
-    "headline": "CRWV Slips 4% Even as Orders for Its $4.3B Loan Top $10 Billion",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-07T19:03:04+00:00",
-    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63931284/coreweave-stock-loan-demand-bankruptcy?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
-  },
-  {
-    "id": "n6595a98926",
-    "headline": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today\u2019s Market",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-07T18:01:00+00:00",
-    "url": "https://finance.yahoo.com/m/2b11f5a6-2627-3129-a462-e31846d2811d/tesla%2C-spacex%2C-nvidia%2C.html?.tsrc=rss"
-  },
-  {
-    "id": "nb31a666340",
-    "headline": "Applied Digital Announces Proposed Offering of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-07T17:25:00+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-announces-proposed-offering-172500897.html?.tsrc=rss"
-  },
-  {
-    "id": "n672d1f7647",
-    "headline": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-07T15:50:17+00:00",
-    "url": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html?.tsrc=rss"
-  },
-  {
-    "id": "n29a04718db",
-    "headline": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-07T15:40:14+00:00",
-    "url": "https://finance.yahoo.com/m/d6d45821-12f8-3df4-99be-4bd62dcda3db/bloom-energy%2C-quanta%2C-vertiv%3A.html?.tsrc=rss"
-  },
-  {
-    "id": "n2ed7f18d37",
-    "headline": "A 65-Year-Old Who Bought 1,000 Bloom Energy Shares at $14 Just Watched It Tumble 9% After a SpaceX-Fueled 32% Week. Here\u2019s What\u2019s Left of His $202,000 Gain",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-07T14:57:11+00:00",
-    "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-bloom-energy-shares-at-14-just-watched-it-tumble-9-after-a-spacex-fueled-32-week-heres-whats-left-of-his-202000-gain/?.tsrc=rss"
-  },
-  {
-    "id": "nab131872e6",
-    "headline": "Bloom Energy Sinks 9% as AI Spending Fears Return: Morningstar Calls It \u201cAt Best, Priced to Perfection\u201d",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-07T14:33:29+00:00",
-    "url": "https://www.tikr.com/blog/bloom-energy-sinks-9-as-ai-spending-fears-return-morningstar-calls-it-at-best-priced-to-perfection?ref=yahoofinance&tlnk=yf-261207-c8xq7jmf&.tsrc=rss"
-  },
-  {
-    "id": "nc1030a09be",
-    "headline": "Could Cheap Vistra Stock Belong In Your Portfolio?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-07T13:34:53+00:00",
-    "url": "https://www.trefis.com/stock/vst/articles/631751/could-cheap-vistra-stock-belong-in-your-portfolio/2026-12-07?.tsrc=rss"
-  },
-  {
-    "id": "n6221974caa",
-    "headline": "Natural Gas Holds Ground Amid Mild Start to Winter: 3 Stocks to Watch",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "EQT"
-    ],
-    "ts": "2026-12-07T13:22:00+00:00",
-    "url": "https://finance.yahoo.com/energy/articles/natural-gas-holds-ground-amid-132200332.html?.tsrc=rss"
-  },
-  {
-    "id": "n79337b9c39",
-    "headline": "Bloom Energy Has a Potentially Huge AI Catalyst. SpaceX Is at the Center of It.",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-07T12:30:03+00:00",
-    "url": "https://www.barchart.com/story/news/9167215/bloom-energy-has-a-potentially-huge-ai-catalyst-spacex-is-at-the-center-of-it?.tsrc=rss"
-  },
-  {
-    "id": "n95be1e8340",
-    "headline": "What Moved Applied Digital Stock?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-07T11:08:02+00:00",
-    "url": "https://www.trefis.com/stock/apld/articles/631839/what-moved-applied-digital-stock/2026-12-07?.tsrc=rss"
-  },
-  {
-    "id": "n84bdc77d29",
-    "headline": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week \u2014 Morningstar Sees 52% Downside But Retail Says \u2018Buy\u2019 The Dip",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-07T07:59:10+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss"
-  },
-  {
-    "id": "nce71a3cbb6",
-    "headline": "Applied Digital (APLD) Lands $5.4 Billion AI Lease As Backlog Tops $41 Billion",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-07T06:09:14+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-apld-lands-5-060914732.html?.tsrc=rss"
   }
 ]
