@@ -1,36 +1,6 @@
 {
   "fixtures": [
     {
-      "id": "fx-1id3jc8",
-      "teamId": "india-a-men",
-      "teamName": "India A Men",
-      "opponent": "Nepal",
-      "startTimeUtc": "2026-12-11T00:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "India A tour of Nepal, 2026 (Postponed)",
-      "seriesStartUtc": "2026-12-09T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-13T00:00:00.000Z",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-xz1x4a",
-      "teamId": "india-a-women",
-      "teamName": "India A Women",
-      "opponent": "England A Women",
-      "startTimeUtc": "2026-12-11T08:30:00.000Z",
-      "hasStartTime": true,
-      "format": "Other",
-      "formatLabel": "Unknown",
-      "series": "England A Women tour of India 2026",
-      "seriesStartUtc": "2026-11-30T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-22T00:00:00.000Z",
-      "venue": "Wankhede Stadium, Mumbai",
-      "source": "cricapi"
-    },
-    {
       "id": "fx-1ieidgq",
       "teamId": "india-a-men",
       "teamName": "India A Men",
@@ -452,9 +422,9 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T16:02:14.768Z",
-    "windowStart": "2026-12-09T00:00:00.000Z",
-    "windowEnd": "2027-06-09T00:00:00.000Z",
+    "generatedAt": "2026-12-11T19:06:32.288Z",
+    "windowStart": "2026-12-11T00:00:00.000Z",
+    "windowEnd": "2027-06-11T00:00:00.000Z",
     "sources": [
       {
         "id": "espn",
@@ -470,7 +440,7 @@
       {
         "id": "cricapi",
         "ok": true,
-        "count": 30
+        "count": 28
       },
       {
         "id": "manual",
