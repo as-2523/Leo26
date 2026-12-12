@@ -1,5 +1,55 @@
 [
   {
+    "id": "n999ffca12c",
+    "headline": "Anthropic Is Joining the Nasdaq 100\u2014and CoreWeave Is Getting the Boot",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-12T16:18:00+00:00",
+    "url": "https://finance.yahoo.com/m/7207d154-0ddf-3959-baa3-05c9b36198dc/anthropic-is-joining-the.html?.tsrc=rss"
+  },
+  {
+    "id": "n825e48ea11",
+    "headline": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-12T14:22:40+00:00",
+    "url": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/?.tsrc=rss"
+  },
+  {
+    "id": "n12f9b4b084",
+    "headline": "Nvidia\u2019s 10-Q Warning Is \u201cVery, Very Bearish\u201d for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-12T12:36:37+00:00",
+    "url": "https://www.tikr.com/blog/nvidias-10-q-warning-is-very-very-bearish-for-neoclouds-per-a-market-analyst-coreweave-holders-should-worry?ref=yahoofinance&tlnk=yf-261212-ww2j9fp6&.tsrc=rss"
+  },
+  {
+    "id": "nb990d55206",
+    "headline": "339% Upside for CoreWeave? Northland Thinks So, and Here\u2019s How",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-12T12:05:53+00:00",
+    "url": "https://www.tikr.com/blog/339-upside-for-coreweave-northland-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261212-34945vh2&.tsrc=rss"
+  },
+  {
+    "id": "na25d4a6714",
+    "headline": "Nvidia Will Rent Its Own Chips. \u201cPlease Explain That Neocloud Moat to Me Again,\u201d Says Jim Chanos. Bad News for CoreWeave and Nebius",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-12T11:35:55+00:00",
+    "url": "https://www.tikr.com/blog/nvidia-will-rent-its-own-chips-please-explain-that-neocloud-moat-to-me-again-says-jim-chanos-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261212-598w8xmg&.tsrc=rss"
+  },
+  {
     "id": "n3e568ee28f",
     "headline": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing \u201cProject Delays\u201d",
     "source": "Yahoo Finance",
@@ -448,55 +498,5 @@
     ],
     "ts": "2026-12-09T15:27:38+00:00",
     "url": "https://www.tikr.com/blog/could-vistra-actually-climb-66-or-is-td-cowen-totally-wrong?ref=yahoofinance&tlnk=yf-261209-wr92pfgv&.tsrc=rss"
-  },
-  {
-    "id": "ne75b0b58e4",
-    "headline": "Can Applied Digital's Data Center Expansion Sustain Revenue Growth?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-09T15:03:00+00:00",
-    "url": "https://finance.yahoo.com/technology/articles/applied-digitals-data-center-expansion-150300816.html?.tsrc=rss"
-  },
-  {
-    "id": "n17d72d5d07",
-    "headline": "Applied Digital vs. IREN: Which AI Stock Comes Out Ahead?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-09T15:01:29+00:00",
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-digital-vs-iren-which-ai-stock-comes-out-ahead/?.tsrc=rss"
-  },
-  {
-    "id": "nd80c3a48c3",
-    "headline": "Here's Why Solaris Energy Infrastructure, Inc. (SEI) Is a Great 'Buy the Bottom' Stock Now",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "SEI"
-    ],
-    "ts": "2026-12-09T13:55:03+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-solaris-energy-infrastructure-135503501.html?.tsrc=rss"
-  },
-  {
-    "id": "nc4250f585e",
-    "headline": "Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-09T13:37:39+00:00",
-    "url": "https://www.tikr.com/blog/applied-digital-just-dropped-16-in-a-week-on-ai-spending-fears-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261209-492wfxq3&.tsrc=rss"
-  },
-  {
-    "id": "n57ef37ff5d",
-    "headline": "Bloom Energy vs. GE Vernova: Which AI Power Stock Has the Better Path From Here?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-09T13:28:01+00:00",
-    "url": "https://www.fool.com/investing/2026/12/09/bloom-energy-vs-ge-vernova-which-ai-power-stock-has-the-better-path-from-here/?.tsrc=rss"
   }
 ]
