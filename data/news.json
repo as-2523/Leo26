@@ -1,5 +1,75 @@
 [
   {
+    "id": "n6a17655256",
+    "headline": "Opinion: AI Borrowers Will Pay \u201c11%, 12%, 13%, 14%, 15%,\u201d per Chamath Palihapitiya. CoreWeave\u2019s Bonds Already Do",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-13T17:20:59+00:00",
+    "url": "https://www.tikr.com/blog/opinion-ai-borrowers-will-pay-11-12-13-14-15-per-chamath-palihapitiya-coreweaves-bonds-already-do?ref=yahoofinance&tlnk=yf-261213-r28f366q&.tsrc=rss"
+  },
+  {
+    "id": "n0e3b5bda3a",
+    "headline": "AI\u2019s Leverage Sits \u201cOutside of the Banking System This Time,\u201d per Danny Moses. That Spares JPMorgan, Not CoreWeave",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-13T14:50:51+00:00",
+    "url": "https://www.tikr.com/blog/ais-leverage-sits-outside-of-the-banking-system-this-time-per-danny-moses-that-spares-jpmorgan-not-coreweave?ref=yahoofinance&tlnk=yf-261213-jv4gc37f&.tsrc=rss"
+  },
+  {
+    "id": "n7ce85f54d2",
+    "headline": "Opinion: AI Business Will \u201cMove to the Bigger Companies,\u201d per Alex Kantrowitz. Amazon, Alphabet and Microsoft Take the Spoils",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-13T13:21:04+00:00",
+    "url": "https://www.tikr.com/blog/opinion-ai-business-will-move-to-the-bigger-companies-per-alex-kantrowitz-amazon-alphabet-and-microsoft-take-the-spoils?ref=yahoofinance&tlnk=yf-261213-mrj2jc2j&.tsrc=rss"
+  },
+  {
+    "id": "n3fde0d48a3",
+    "headline": "Nvidia Looks \u201ca Little Bit Less Generous\u201d With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-13T11:33:01+00:00",
+    "url": "https://www.tikr.com/blog/nvidia-looks-a-little-bit-less-generous-with-financial-support-per-a-closing-bell-guest-coreweave-feels-it-first?ref=yahoofinance&tlnk=yf-261213-gf3jjc29&.tsrc=rss"
+  },
+  {
+    "id": "n737b2e5d26",
+    "headline": "SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-13T03:35:02+00:00",
+    "url": "https://www.fool.com/investing/2026/12/12/spacexs-43-gigawatt-bloom-energy-plan-could-be-worth-14-billion-more-than-3-times-blooms-2026-revenue-heres-why-im-still-not-chasing-the-stock/?.tsrc=rss"
+  },
+  {
+    "id": "n6c2f9e9973",
+    "headline": "Oracle Could Be \u201ca Contagion for the Rest\u201d of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-13T00:35:30+00:00",
+    "url": "https://www.tikr.com/blog/oracle-could-be-a-contagion-for-the-rest-of-ai-if-funding-tightens-per-a-market-analyst-coreweave-is-next?ref=yahoofinance&tlnk=yf-261212-gqgg4mjx&.tsrc=rss"
+  },
+  {
+    "id": "n7e10262f87",
+    "headline": "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-12T23:07:01+00:00",
+    "url": "https://www.fool.com/investing/2026/12/12/bloom-energy-stock-has-fallen-about-23-in-6-trading-days-here-s-why-i-m-not-buying/?.tsrc=rss"
+  },
+  {
     "id": "n999ffca12c",
     "headline": "Anthropic Is Joining the Nasdaq 100\u2014and CoreWeave Is Getting the Boot",
     "source": "Yahoo Finance",
@@ -48,6 +118,36 @@
     ],
     "ts": "2026-12-12T11:35:55+00:00",
     "url": "https://www.tikr.com/blog/nvidia-will-rent-its-own-chips-please-explain-that-neocloud-moat-to-me-again-says-jim-chanos-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261212-598w8xmg&.tsrc=rss"
+  },
+  {
+    "id": "na52b131e47",
+    "headline": "Texas Delayed 18 Large Projects That \u201cCouldn\u2019t Prove Financing or Land Ownership,\u201d Unusual Whales Says. That\u2019s a Warning for Vistra",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-12T06:45:44+00:00",
+    "url": "https://www.tikr.com/blog/texas-delayed-18-large-projects-that-couldnt-prove-financing-or-land-ownership-unusual-whales-says-thats-a-warning-for-vistra?ref=yahoofinance&tlnk=yf-261213-3w2rwp3p&.tsrc=rss"
+  },
+  {
+    "id": "ne8d13016e3",
+    "headline": "Soluna Holdings and Applied Digital sign $1B AI lease with ChronoScale (CEO interview)",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-11T23:53:27+00:00",
+    "url": "https://blockspace.media/short/soluna-holdings-and-applied-digital-sign-1b-ai-lease-with-chronoscale-ceo-interview/?.tsrc=rss"
+  },
+  {
+    "id": "n8556711c45",
+    "headline": "ERCOT Batch Zero Results, Soluna and Applied Digital\u2019s $1B Lease, Dark Horse CTO Interview",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-11T23:49:00+00:00",
+    "url": "https://blockspace.media/podcast/ercot-batch-zero-results-soluna-and-applied-digitals-1b-lease-dark-horse-cto-interview/?.tsrc=rss"
   },
   {
     "id": "n3e568ee28f",
@@ -398,105 +498,5 @@
     ],
     "ts": "2026-12-09T20:14:19+00:00",
     "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-201419788.html?.tsrc=rss"
-  },
-  {
-    "id": "nbe14ed7d6f",
-    "headline": "CoreWeave Rises 3% as Canaccord Starts at Buy, Says \u201cLean Into the Discounts Fear Has Created\u201d",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-09T19:35:34+00:00",
-    "url": "https://www.tikr.com/blog/coreweave-rises-3-as-canaccord-starts-at-buy-says-lean-into-the-discounts-fear-has-created?ref=yahoofinance&tlnk=yf-261209-mvmw55rj&.tsrc=rss"
-  },
-  {
-    "id": "nede5351e8b",
-    "headline": "Is Jane Street the new Buffett for the neocloud crisis?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-09T19:06:15+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jane-street-buffett-neocloud-crisis-190615403.html?.tsrc=rss"
-  },
-  {
-    "id": "ne892021d29",
-    "headline": "Needham sees about 4 GW of neocloud capacity coming online in 2027, keeps ratings unchanged",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-09T18:59:37+00:00",
-    "url": "https://blockspace.media/insight/needham-neocloud-capacity-forecast/?.tsrc=rss"
-  },
-  {
-    "id": "n23b3c57d1c",
-    "headline": "CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-09T18:27:22+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-rise-4-5-182722477.html?.tsrc=rss"
-  },
-  {
-    "id": "ndd48b114e5",
-    "headline": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns \u201cNearly Every Enabling Condition Has Since Weakened.\u201d Time to Buy?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-09T17:20:56+00:00",
-    "url": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3&.tsrc=rss"
-  },
-  {
-    "id": "naae2e6205a",
-    "headline": "Bloom Energy (BE) Stock Could Be Reasonable Given Its Cash Flow Outlook",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-09T17:14:03+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-could-reasonable-171403852.html?.tsrc=rss"
-  },
-  {
-    "id": "n1b2bf54c00",
-    "headline": "NBIS Stock Could Double On AI Demand Being 'Real And Still Compounding,' Canaccord Says",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-09T16:53:32+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/nbis-stock-could-double-on-ai-demand-being-real-and-still-compounding-canaccord-says/cN5kRQAR9wt?.tsrc=rss"
-  },
-  {
-    "id": "n3d8c2a461c",
-    "headline": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-09T16:04:00+00:00",
-    "url": "https://247wallst.com/investing/2026/12/09/prediction-bloom-energy-stock-could-have-another-big-year-after-3-guidance-raises/?.tsrc=rss"
-  },
-  {
-    "id": "ndb8f214e34",
-    "headline": "What Makes Solaris Energy Infrastructure, Inc. (SEI) a Strong Momentum Stock: Buy Now?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "SEI"
-    ],
-    "ts": "2026-12-09T16:00:02+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/makes-solaris-energy-infrastructure-inc-160002090.html?.tsrc=rss"
-  },
-  {
-    "id": "n09dbb764f2",
-    "headline": "Could Vistra Actually Climb 66%? Or Is TD Cowen Totally Wrong?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-09T15:27:38+00:00",
-    "url": "https://www.tikr.com/blog/could-vistra-actually-climb-66-or-is-td-cowen-totally-wrong?ref=yahoofinance&tlnk=yf-261209-wr92pfgv&.tsrc=rss"
   }
 ]
