@@ -1,19 +1,11 @@
 {
   "ticker": "BW",
-  "current_price": 3.76,
-  "prev_close": 3.82,
-  "day_change_pct": -1.57,
+  "current_price": 3.88,
+  "prev_close": 3.76,
+  "day_change_pct": 3.19,
   "week_52_high": 22.03,
   "week_52_low": 3.065,
   "history": [
-    {
-      "date": "2026-08-06",
-      "open": 9.35,
-      "high": 9.76,
-      "low": 9.06,
-      "close": 9.38,
-      "volume": 1586300
-    },
     {
       "date": "2026-08-07",
       "open": 9.68,
@@ -725,8 +717,16 @@
       "low": 3.645,
       "close": 3.76,
       "volume": 3877900
+    },
+    {
+      "date": "2026-12-14",
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 3583016
     }
   ],
-  "as_of": "2026-12-13T22:04:31.948514+00:00",
+  "as_of": "2026-12-15T02:27:36.884667+00:00",
   "stale": false
 }
