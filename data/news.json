@@ -1,5 +1,125 @@
 [
   {
+    "id": "nb9a6be1302",
+    "headline": "GE Vernova, Bloom Energy Jump As AI Infrastructure Stocks Power Up",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-16T17:13:12+00:00",
+    "url": "https://finance.yahoo.com/m/1fc33e5f-3a16-3ed3-9836-4ca6d6de7902/ge-vernova%2C-bloom-energy-jump.html?.tsrc=rss"
+  },
+  {
+    "id": "n3a644df0b2",
+    "headline": "Flox Lets Enterprises Own and Secure their Software Supply Chain With Launch of Flox Enterprise",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-16T17:03:00+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/flox-lets-enterprises-own-secure-170300764.html?.tsrc=rss"
+  },
+  {
+    "id": "n99169f5ded",
+    "headline": "EQT (EQT) Stock May Be Below Fair Value On Pipeline Permitting News",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "EQT"
+    ],
+    "ts": "2026-12-16T16:08:37+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/eqt-eqt-stock-may-below-160837428.html?.tsrc=rss"
+  },
+  {
+    "id": "n936569c039",
+    "headline": "Citizens JMP\u2019s $180 Target Says CoreWeave\u2019s 70% Selloff Went Too Far",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-16T16:07:43+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-stock-citizens-jmp-180-price-target?ref=yahoofinance&tlnk=yf-261216-hxx644gm&.tsrc=rss"
+  },
+  {
+    "id": "na2caea2b0a",
+    "headline": "All You Need to Know About Bloom Energy (BE) Rating Upgrade to Buy",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-16T16:00:07+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/know-bloom-energy-rating-upgrade-160007021.html?.tsrc=rss"
+  },
+  {
+    "id": "nb8d680672f",
+    "headline": "EQT (EQT) Stock Dropped, So What Is Driving Attention Now?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "EQT"
+    ],
+    "ts": "2026-12-16T15:13:38+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/eqt-eqt-stock-dropped-driving-151338028.html?.tsrc=rss"
+  },
+  {
+    "id": "ne520953830",
+    "headline": "Could Vistra Actually Climb 63%? Or Is Morgan Stanley Asking Too Much?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-16T14:47:12+00:00",
+    "url": "https://www.tikr.com/blog/could-vistra-actually-climb-63-or-is-morgan-stanley-asking-too-much?ref=yahoofinance&tlnk=yf-261216-4rxw95vp&.tsrc=rss"
+  },
+  {
+    "id": "n3a15b90b8d",
+    "headline": "Nebius Pushed Its $7-9 Billion ARR Target to \u201cPerhaps in February or March,\u201d per Ankur Crawford. Neocloud Delays Keep Spreading",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-16T14:37:09+00:00",
+    "url": "https://www.tikr.com/blog/nebius-pushed-its-7-9-billion-arr-target-to-perhaps-in-february-or-march-per-ankur-crawford-neocloud-delays-keep-spreading?ref=yahoofinance&tlnk=yf-261216-cq96xfvc&.tsrc=rss"
+  },
+  {
+    "id": "n077889c40e",
+    "headline": "Are Bloom Energy Stock's Early Signs Still There?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-16T12:14:08+00:00",
+    "url": "https://www.trefis.com/stock/be/articles/635261/are-bloom-energy-stock-s-early-signs-still-there/2026-12-16?.tsrc=rss"
+  },
+  {
+    "id": "nd426c54c2c",
+    "headline": "Is Vistra Stock Increasing Your Market Risk?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-16T11:29:52+00:00",
+    "url": "https://www.trefis.com/stock/vst/articles/635233/is-vistra-stock-increasing-your-market-risk-2/2026-12-16?.tsrc=rss"
+  },
+  {
+    "id": "n664024baa0",
+    "headline": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-16T09:46:36+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-67hf29v3&.tsrc=rss"
+  },
+  {
+    "id": "n7327d05a9f",
+    "headline": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-16T03:57:01+00:00",
+    "url": "https://www.fool.com/investing/2026/12/15/coreweave-is-about-to-be-dropped-from-the-nasdaq-100-here-s-where-i-stand-on-the-stock/?.tsrc=rss"
+  },
+  {
     "id": "n58ffbff651",
     "headline": "KeyBanc\u2019s $27 Target Says Applied Digital\u2019s Selloff Went Too Far",
     "source": "Yahoo Finance",
@@ -378,125 +498,5 @@
     ],
     "ts": "2026-12-13T00:35:30+00:00",
     "url": "https://www.tikr.com/blog/oracle-could-be-a-contagion-for-the-rest-of-ai-if-funding-tightens-per-a-market-analyst-coreweave-is-next?ref=yahoofinance&tlnk=yf-261212-gqgg4mjx&.tsrc=rss"
-  },
-  {
-    "id": "n7e10262f87",
-    "headline": "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-12T23:07:01+00:00",
-    "url": "https://www.fool.com/investing/2026/12/12/bloom-energy-stock-has-fallen-about-23-in-6-trading-days-here-s-why-i-m-not-buying/?.tsrc=rss"
-  },
-  {
-    "id": "n999ffca12c",
-    "headline": "Anthropic Is Joining the Nasdaq 100\u2014and CoreWeave Is Getting the Boot",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-12T16:18:00+00:00",
-    "url": "https://finance.yahoo.com/m/7207d154-0ddf-3959-baa3-05c9b36198dc/anthropic-is-joining-the.html?.tsrc=rss"
-  },
-  {
-    "id": "n825e48ea11",
-    "headline": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-12T14:22:40+00:00",
-    "url": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/?.tsrc=rss"
-  },
-  {
-    "id": "n12f9b4b084",
-    "headline": "Nvidia\u2019s 10-Q Warning Is \u201cVery, Very Bearish\u201d for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-12T12:36:37+00:00",
-    "url": "https://www.tikr.com/blog/nvidias-10-q-warning-is-very-very-bearish-for-neoclouds-per-a-market-analyst-coreweave-holders-should-worry?ref=yahoofinance&tlnk=yf-261212-ww2j9fp6&.tsrc=rss"
-  },
-  {
-    "id": "nb990d55206",
-    "headline": "339% Upside for CoreWeave? Northland Thinks So, and Here\u2019s How",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-12T12:05:53+00:00",
-    "url": "https://www.tikr.com/blog/339-upside-for-coreweave-northland-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261212-34945vh2&.tsrc=rss"
-  },
-  {
-    "id": "na25d4a6714",
-    "headline": "Nvidia Will Rent Its Own Chips. \u201cPlease Explain That Neocloud Moat to Me Again,\u201d Says Jim Chanos. Bad News for CoreWeave and Nebius",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-12T11:35:55+00:00",
-    "url": "https://www.tikr.com/blog/nvidia-will-rent-its-own-chips-please-explain-that-neocloud-moat-to-me-again-says-jim-chanos-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261212-598w8xmg&.tsrc=rss"
-  },
-  {
-    "id": "na52b131e47",
-    "headline": "Texas Delayed 18 Large Projects That \u201cCouldn\u2019t Prove Financing or Land Ownership,\u201d Unusual Whales Says. That\u2019s a Warning for Vistra",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-12T06:45:44+00:00",
-    "url": "https://www.tikr.com/blog/texas-delayed-18-large-projects-that-couldnt-prove-financing-or-land-ownership-unusual-whales-says-thats-a-warning-for-vistra?ref=yahoofinance&tlnk=yf-261213-3w2rwp3p&.tsrc=rss"
-  },
-  {
-    "id": "ne8d13016e3",
-    "headline": "Soluna Holdings and Applied Digital sign $1B AI lease with ChronoScale (CEO interview)",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-11T23:53:27+00:00",
-    "url": "https://blockspace.media/short/soluna-holdings-and-applied-digital-sign-1b-ai-lease-with-chronoscale-ceo-interview/?.tsrc=rss"
-  },
-  {
-    "id": "n8556711c45",
-    "headline": "ERCOT Batch Zero Results, Soluna and Applied Digital\u2019s $1B Lease, Dark Horse CTO Interview",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-11T23:49:00+00:00",
-    "url": "https://blockspace.media/podcast/ercot-batch-zero-results-soluna-and-applied-digitals-1b-lease-dark-horse-cto-interview/?.tsrc=rss"
-  },
-  {
-    "id": "n3e568ee28f",
-    "headline": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing \u201cProject Delays\u201d",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-11T22:15:54+00:00",
-    "url": "https://www.tikr.com/blog/coreweave-sinks-7-as-wells-fargo-warns-neocloud-credit-risk-is-causing-project-delays?ref=yahoofinance&tlnk=yf-261211-qq357575&.tsrc=rss"
-  },
-  {
-    "id": "nc9e44ab001",
-    "headline": "Bloom Energy (BE) Stock Sinks As Market Gains: Here's Why",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-11T22:00:02+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-sinks-market-220002280.html?.tsrc=rss"
-  },
-  {
-    "id": "n7105c38176",
-    "headline": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-11T21:38:00+00:00",
-    "url": "https://finance.yahoo.com/m/19a59a98-90db-32f2-88e4-f5f134dce21a/the-ai-race-needs-cash%2C-and.html?.tsrc=rss"
   }
 ]

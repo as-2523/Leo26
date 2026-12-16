@@ -1,19 +1,11 @@
 {
   "ticker": "INFY",
-  "current_price": 12.48,
-  "prev_close": 12.67,
-  "day_change_pct": -1.5,
+  "current_price": 11.97,
+  "prev_close": 12.48,
+  "day_change_pct": -4.09,
   "week_52_high": 30.0,
   "week_52_low": 10.12,
   "history": [
-    {
-      "date": "2026-08-10",
-      "open": 12.45,
-      "high": 12.64,
-      "low": 12.42,
-      "close": 12.56,
-      "volume": 12604300
-    },
     {
       "date": "2026-08-11",
       "open": 12.51,
@@ -720,13 +712,21 @@
     },
     {
       "date": "2026-12-15",
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "volume": 13563250
+      "open": 12.57,
+      "high": 12.62,
+      "low": 12.44,
+      "close": 12.48,
+      "volume": 13563300
+    },
+    {
+      "date": "2026-12-16",
+      "open": 12.17,
+      "high": 12.24,
+      "low": 11.91,
+      "close": 11.97,
+      "volume": 8834157
     }
   ],
-  "as_of": "2026-12-16T02:32:24.801205+00:00",
+  "as_of": "2026-12-16T17:29:16.155171+00:00",
   "stale": false
 }
