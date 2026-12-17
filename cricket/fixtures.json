@@ -1,36 +1,6 @@
 {
   "fixtures": [
     {
-      "id": "fx-1xi06lc",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "South Africa Women",
-      "startTimeUtc": "2026-12-16T08:00:00.000Z",
-      "hasStartTime": true,
-      "format": "Other",
-      "formatLabel": "Unknown",
-      "series": "India Women tour of South Africa, 2026",
-      "seriesStartUtc": "2026-12-09T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-30T00:00:00.000Z",
-      "venue": "Boland Park, Paarl",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-1hs4lps",
-      "teamId": "india-men",
-      "teamName": "India Men",
-      "opponent": "Sri Lanka",
-      "startTimeUtc": "2026-12-16T08:30:00.000Z",
-      "hasStartTime": true,
-      "format": "Other",
-      "formatLabel": "Unknown",
-      "series": "Sri Lanka tour of India, 2026",
-      "seriesStartUtc": "2026-12-13T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-27T00:00:00.000Z",
-      "venue": "M. Chinnaswamy Stadium, Bengaluru",
-      "source": "cricapi"
-    },
-    {
       "id": "fx-1qs2xo2",
       "teamId": "india-a-women",
       "teamName": "India A Women",
@@ -271,36 +241,6 @@
       "source": "cricapi"
     },
     {
-      "id": "fx-4hx1pu",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "England Women",
-      "startTimeUtc": "2027-02-14T14:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "ICC Women’s Champions Trophy 2027",
-      "seriesStartUtc": "2027-02-14T00:00:00.000Z",
-      "seriesEndUtc": "2027-02-28T00:00:00.000Z",
-      "venue": "Brabourne Stadium, Mumbai",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-195bvok",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "New Zealand Women",
-      "startTimeUtc": "2027-02-16T14:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "ICC Women’s Champions Trophy 2027",
-      "seriesStartUtc": "2027-02-14T00:00:00.000Z",
-      "seriesEndUtc": "2027-02-28T00:00:00.000Z",
-      "venue": "Brabourne Stadium, Mumbai",
-      "source": "cricapi"
-    },
-    {
       "id": "fx-1y96276",
       "teamId": "india-men",
       "teamName": "India Men",
@@ -313,51 +253,6 @@
       "seriesStartUtc": "2027-01-21T00:00:00.000Z",
       "seriesEndUtc": "2027-03-03T00:00:00.000Z",
       "venue": "JSCA International Stadium Complex, Ranchi",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-1vb05cf",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "South Africa Women",
-      "startTimeUtc": "2027-02-20T14:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "ICC Women’s Champions Trophy 2027",
-      "seriesStartUtc": "2027-02-14T00:00:00.000Z",
-      "seriesEndUtc": "2027-02-28T00:00:00.000Z",
-      "venue": "BCA Stadium, Kotambi, Vadodara",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-c4ob5r",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "Australia Women",
-      "startTimeUtc": "2027-02-23T14:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "ICC Women’s Champions Trophy 2027",
-      "seriesStartUtc": "2027-02-14T00:00:00.000Z",
-      "seriesEndUtc": "2027-02-28T00:00:00.000Z",
-      "venue": "Brabourne Stadium, Mumbai",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-3b19yo",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "Sri Lanka Women",
-      "startTimeUtc": "2027-02-25T14:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "ICC Women’s Champions Trophy 2027",
-      "seriesStartUtc": "2027-02-14T00:00:00.000Z",
-      "seriesEndUtc": "2027-02-28T00:00:00.000Z",
-      "venue": "Brabourne Stadium, Mumbai",
       "source": "cricapi"
     },
     {
@@ -377,9 +272,9 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-15T22:45:05.354Z",
-    "windowStart": "2026-12-15T00:00:00.000Z",
-    "windowEnd": "2027-06-15T00:00:00.000Z",
+    "generatedAt": "2026-12-17T09:22:34.810Z",
+    "windowStart": "2026-12-17T00:00:00.000Z",
+    "windowEnd": "2027-06-17T00:00:00.000Z",
     "sources": [
       {
         "id": "espn",
@@ -395,7 +290,7 @@
       {
         "id": "cricapi",
         "ok": true,
-        "count": 25
+        "count": 18
       },
       {
         "id": "manual",
@@ -428,6 +323,12 @@
         "startUtc": "2027-01-21T00:00:00.000Z",
         "endUtc": "2027-02-06T00:00:00.000Z",
         "sourceUrl": "https://www.espncricinfo.com/search?query=ICC%20Under%2019%20Women's%20T20%20World%20Cup%202027"
+      },
+      {
+        "name": "ICC Women’s Champions Trophy 2027",
+        "startUtc": "2027-02-14T00:00:00.000Z",
+        "endUtc": "2027-02-28T00:00:00.000Z",
+        "sourceUrl": "https://www.espncricinfo.com/search?query=ICC%20Women%E2%80%99s%20Champions%20Trophy%202027"
       }
     ]
   }
