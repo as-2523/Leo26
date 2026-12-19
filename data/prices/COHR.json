@@ -1,19 +1,11 @@
 {
   "ticker": "COHR",
-  "current_price": 287.37,
-  "prev_close": 258.98,
-  "day_change_pct": 10.96,
+  "current_price": 293.34,
+  "prev_close": 287.37,
+  "day_change_pct": 2.08,
   "week_52_high": 440.0,
   "week_52_low": 160.23,
   "history": [
-    {
-      "date": "2026-08-12",
-      "open": 358.14,
-      "high": 362.06,
-      "low": 338.73,
-      "close": 355.64,
-      "volume": 12452800
-    },
     {
       "date": "2026-08-13",
       "open": 344.88,
@@ -724,9 +716,17 @@
       "high": 289.14,
       "low": 268.0,
       "close": 287.37,
-      "volume": 7401000
+      "volume": 7461900
+    },
+    {
+      "date": "2026-12-18",
+      "open": 280.5,
+      "high": 295.19,
+      "low": 279.5,
+      "close": 293.34,
+      "volume": 8254700
     }
   ],
-  "as_of": "2026-12-18T13:11:47.240194+00:00",
+  "as_of": "2026-12-19T12:39:31.800647+00:00",
   "stale": false
 }
