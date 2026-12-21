@@ -1,19 +1,11 @@
 {
   "ticker": "MOD",
-  "current_price": 252.0,
-  "prev_close": 253.21,
-  "day_change_pct": -0.48,
+  "current_price": 252.28,
+  "prev_close": 252.0,
+  "day_change_pct": 0.11,
   "week_52_high": 323.25,
   "week_52_low": 87.84,
   "history": [
-    {
-      "date": "2026-08-13",
-      "open": 200.35,
-      "high": 206.38,
-      "low": 196.77,
-      "close": 203.51,
-      "volume": 1049900
-    },
     {
       "date": "2026-08-14",
       "open": 201.74,
@@ -725,8 +717,16 @@
       "low": 251.82,
       "close": 252.0,
       "volume": 3049200
+    },
+    {
+      "date": "2026-12-21",
+      "open": 252.72,
+      "high": 252.8,
+      "low": 252.06,
+      "close": 252.28,
+      "volume": 788842
     }
   ],
-  "as_of": "2026-12-20T12:45:31.575797+00:00",
+  "as_of": "2026-12-21T15:57:36.158482+00:00",
   "stale": false
 }
