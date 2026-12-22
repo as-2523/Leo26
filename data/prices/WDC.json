@@ -1,8 +1,8 @@
 {
   "ticker": "WDC",
-  "current_price": 365.255,
+  "current_price": 366.45,
   "prev_close": 365.1,
-  "day_change_pct": 0.04,
+  "day_change_pct": 0.37,
   "week_52_high": 799.87,
   "week_52_low": 171.26,
   "history": [
@@ -716,17 +716,17 @@
       "high": 380.24,
       "low": 352.76,
       "close": 365.1,
-      "volume": 13131600
+      "volume": 13162200
     },
     {
       "date": "2026-12-21",
       "open": 365.6,
-      "high": 367.6,
+      "high": 367.67,
       "low": 357.24,
-      "close": 365.255,
-      "volume": 1260706
+      "close": 366.45,
+      "volume": 5517500
     }
   ],
-  "as_of": "2026-12-21T15:57:43.212417+00:00",
+  "as_of": "2026-12-22T14:29:23.486681+00:00",
   "stale": false
 }

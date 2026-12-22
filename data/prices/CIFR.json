@@ -1,8 +1,8 @@
 {
   "ticker": "CIFR",
-  "current_price": 7.535,
+  "current_price": 7.35,
   "prev_close": 7.84,
-  "day_change_pct": -3.89,
+  "day_change_pct": -6.25,
   "week_52_high": 30.14,
   "week_52_low": 4.89,
   "history": [
@@ -716,17 +716,17 @@
       "high": 7.945,
       "low": 7.25,
       "close": 7.84,
-      "volume": 53333600
+      "volume": 53445200
     },
     {
       "date": "2026-12-21",
       "open": 7.9,
       "high": 8.01,
-      "low": 7.44,
-      "close": 7.535,
-      "volume": 12720858
+      "low": 7.31,
+      "close": 7.35,
+      "volume": 35839400
     }
   ],
-  "as_of": "2026-12-21T15:57:38.142854+00:00",
+  "as_of": "2026-12-22T14:29:19.797859+00:00",
   "stale": false
 }
