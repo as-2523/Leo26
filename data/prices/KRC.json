@@ -1,19 +1,11 @@
 {
   "ticker": "KRC",
-  "current_price": 33.73,
-  "prev_close": 33.43,
-  "day_change_pct": 0.9,
+  "current_price": 33.55,
+  "prev_close": 33.73,
+  "day_change_pct": -0.53,
   "week_52_high": 40.85,
   "week_52_low": 27.36,
   "history": [
-    {
-      "date": "2026-08-14",
-      "open": 36.4391,
-      "high": 36.5867,
-      "low": 35.7109,
-      "close": 35.7306,
-      "volume": 881300
-    },
     {
       "date": "2026-08-17",
       "open": 35.6912,
@@ -725,8 +717,16 @@
       "low": 33.25,
       "close": 33.73,
       "volume": 1248400
+    },
+    {
+      "date": "2026-12-22",
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 1021327
     }
   ],
-  "as_of": "2026-12-22T14:29:26.536616+00:00",
+  "as_of": "2026-12-23T14:13:10.712715+00:00",
   "stale": false
 }

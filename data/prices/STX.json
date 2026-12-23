@@ -1,19 +1,11 @@
 {
   "ticker": "STX",
-  "current_price": 611.68,
-  "prev_close": 613.57,
-  "day_change_pct": -0.31,
+  "current_price": 588.95,
+  "prev_close": 611.68,
+  "day_change_pct": -3.72,
   "week_52_high": 1145.0,
   "week_52_low": 274.27,
   "history": [
-    {
-      "date": "2026-08-14",
-      "open": 940.5061,
-      "high": 989.8166,
-      "low": 919.2631,
-      "close": 972.6603,
-      "volume": 5246900
-    },
     {
       "date": "2026-08-17",
       "open": 989.5368,
@@ -725,8 +717,16 @@
       "low": 595.0,
       "close": 611.68,
       "volume": 3484900
+    },
+    {
+      "date": "2026-12-22",
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 3186257
     }
   ],
-  "as_of": "2026-12-22T14:29:22.747029+00:00",
+  "as_of": "2026-12-23T14:13:06.878837+00:00",
   "stale": false
 }

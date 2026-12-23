@@ -1,5 +1,155 @@
 [
   {
+    "id": "ncceabf9e66",
+    "headline": "Solar Stocks Are Surging Again. The Last Clean Energy Mania Offers a Lesson.",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-23T13:38:47+00:00",
+    "url": "https://247wallst.com/investing/2026/12/23/solar-stocks-are-surging-again-the-last-clean-energy-mania-offers-a-lesson/?.tsrc=rss"
+  },
+  {
+    "id": "n36e744254d",
+    "headline": "BMO Raises Its Vistra Target to $201. Is It Still Too Low?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-23T13:37:19+00:00",
+    "url": "https://www.tikr.com/blog/bmo-raises-its-vistra-target-to-201-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-ccm66fjp&.tsrc=rss"
+  },
+  {
+    "id": "n61b6a345b0",
+    "headline": "Vistra is Down 8% in 2026: Bank of America Predicts 45% Returns in The Next Year",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-23T12:25:01+00:00",
+    "url": "https://247wallst.com/investing/2026/12/23/vistra-is-down-8-in-2026-bank-of-america-predicts-45-returns-in-the-next-year/?.tsrc=rss"
+  },
+  {
+    "id": "n134bd54d21",
+    "headline": "Amazon Makes Major Nuclear Power Move to Fuel AI",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-23T11:18:39+00:00",
+    "url": "https://finance.yahoo.com/energy/articles/amazon-makes-major-nuclear-power-111839981.html?.tsrc=rss"
+  },
+  {
+    "id": "n7aca278ec0",
+    "headline": "Applied Digital Stock In Focus As AI Tenant Funding And Chip Rules Shift",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-23T09:10:46+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-stock-focus-ai-091046417.html?.tsrc=rss"
+  },
+  {
+    "id": "n7e2d4fe2d2",
+    "headline": "X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-23T08:07:39+00:00",
+    "url": "https://finance.yahoo.com/energy/articles/x-energy-xe-could-35-080739083.html?.tsrc=rss"
+  },
+  {
+    "id": "nf4ac4676d1",
+    "headline": "Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-23T03:35:02+00:00",
+    "url": "https://www.fool.com/investing/2026/12/22/forget-gas-turbines-this-stock-offers-a-faster-path-to-ai-data-center-power/?.tsrc=rss"
+  },
+  {
+    "id": "n2e1e62a5dd",
+    "headline": "CoreWeave Is the Real Winner of Broadcom\u2019s OpenAI Backstop, Not Oracle",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-23T03:25:20+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-stock-broadcom-openai-backstop?ref=yahoofinance&tlnk=yf-261222-mpxq3677&.tsrc=rss"
+  },
+  {
+    "id": "n8f15019589",
+    "headline": "Bloom Energy (BE) Dips More Than Broader Market: What You Should Know",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-22T22:15:03+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-dips-more-broader-221503679.html?.tsrc=rss"
+  },
+  {
+    "id": "n60596f5ee0",
+    "headline": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-22T22:10:17+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-why-getting-221017841.html?.tsrc=rss"
+  },
+  {
+    "id": "nfbc2e40057",
+    "headline": "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-22T20:01:28+00:00",
+    "url": "https://www.tikr.com/blog/bloom-energy-falls-3-vertiv-down-7-as-chip-export-curbs-hit-ai-infrastructure-stocks?ref=yahoofinance&tlnk=yf-261222-wg9529g4&.tsrc=rss"
+  },
+  {
+    "id": "na44f5f7709",
+    "headline": "What Would CoreWeave's CEO Say About The Slide?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-22T19:07:31+00:00",
+    "url": "https://www.trefis.com/stock/crwv/articles/637570/what-would-coreweave-s-ceo-say-about-the-slide/2026-12-22?.tsrc=rss"
+  },
+  {
+    "id": "n84c279c641",
+    "headline": "CoreWeave Sinks 7% as 331-0 House Vote on Chip Export Bill Drags AI Stocks Lower",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-22T17:54:56+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-sinks-7-as-331-0-house-vote-on-chip-export-bill-drags-ai-stocks-lower?ref=yahoofinance&tlnk=yf-261222-cxj53pwq&.tsrc=rss"
+  },
+  {
+    "id": "n3ee754e862",
+    "headline": "Is CoreWeave Stock In Trouble After Its Bounce?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-22T16:24:35+00:00",
+    "url": "https://www.trefis.com/stock/crwv/articles/637551/is-coreweave-stock-in-trouble-after-its-bounce/2026-12-22?.tsrc=rss"
+  },
+  {
+    "id": "nc7713c3639",
+    "headline": "Wall Street Analysts Think Solaris Energy Infrastructure, Inc. (SEI) Could Surge 39.37%: Read This Before Placing a Bet",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SEI"
+    ],
+    "ts": "2026-12-22T13:55:03+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-solaris-135503204.html?.tsrc=rss"
+  },
+  {
     "id": "ncb88d12cb7",
     "headline": "\u2018Big Short\u2019 Investor Steve Eisman Warns CoreWeave May Go Bankrupt. Is IREN the Safer AI Cloud Stock?",
     "source": "Yahoo Finance",
@@ -48,6 +198,16 @@
     ],
     "ts": "2026-12-22T12:40:07+00:00",
     "url": "https://www.trefis.com/stock/vst/articles/637211/vistra-stock-jumps-6-on-amazon-s-nuclear-deal-talen-rose-52-in-3-months-after-its-own/2026-12-22?.tsrc=rss"
+  },
+  {
+    "id": "nd85ceef0d6",
+    "headline": "How Is EQT Corporation's Stock Performance Compared to Other Energy Stocks",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "EQT"
+    ],
+    "ts": "2026-12-22T11:43:26+00:00",
+    "url": "https://www.barchart.com/story/news/9392030/how-is-eqt-corporation-s-stock-performance-compared-to-other-energy-stocks?.tsrc=rss"
   },
   {
     "id": "n4ff137129c",
@@ -338,165 +498,5 @@
     ],
     "ts": "2026-12-20T04:12:41+00:00",
     "url": "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html?.tsrc=rss"
-  },
-  {
-    "id": "n43bc457641",
-    "headline": "Amazon Could Be the Catalyst Vistra Stock Needs",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-20T01:16:26+00:00",
-    "url": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss"
-  },
-  {
-    "id": "nf5e8ffd1b7",
-    "headline": "In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-20T00:01:53+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/spotlight-coreweave-crwv-gets-36-000153501.html?.tsrc=rss"
-  },
-  {
-    "id": "n680eab63d1",
-    "headline": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-19T19:36:44+00:00",
-    "url": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss"
-  },
-  {
-    "id": "n67ee9e4973",
-    "headline": "Should You Sell Bloom Energy Stock After This Week's Jump?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-19T19:13:01+00:00",
-    "url": "https://www.fool.com/investing/2026/12/19/should-you-sell-bloom-energy-stock-after-this-week-s-jump/?.tsrc=rss"
-  },
-  {
-    "id": "n34f0d16e3e",
-    "headline": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-19T19:06:36+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss"
-  },
-  {
-    "id": "n382615706c",
-    "headline": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners\u2019 GPUs. That\u2019s a Squeeze on CoreWeave and Nebius",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-19T13:36:25+00:00",
-    "url": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261219-54gf7p2w&.tsrc=rss"
-  },
-  {
-    "id": "nbcab1861fd",
-    "headline": "Oracle\u2019s Jupiter Pipeline Approval Is Bigger News for Bloom Energy Than for Oracle",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-19T11:06:53+00:00",
-    "url": "https://www.tikr.com/blog/oracles-jupiter-pipeline-approval-is-bigger-news-for-bloom-energy-than-for-oracle?ref=yahoofinance&tlnk=yf-261219-h6hv5v74&.tsrc=rss"
-  },
-  {
-    "id": "nb83a2965d4",
-    "headline": "Renting GPUs Now Means Paying \u201cas Much as 40% or 50%\u201d Upfront. That\u2019s Bad News for CoreWeave",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-18T21:36:39+00:00",
-    "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm&.tsrc=rss"
-  },
-  {
-    "id": "n1a77a67a7e",
-    "headline": "CoreWeave (CRWV) Secures $4.3 Billion Investment Grade Loan",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-18T19:10:13+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-secures-4-3-191013037.html?.tsrc=rss"
-  },
-  {
-    "id": "nd8ac04f33f",
-    "headline": "The 1 Big Reason Bloom Energy Will Skyrocket Again in 2027",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-18T18:56:01+00:00",
-    "url": "https://www.fool.com/investing/2026/12/18/the-1-big-reason-bloom-energy-will-skyrocket-again-in-2027/?.tsrc=rss"
-  },
-  {
-    "id": "n10391dc4e1",
-    "headline": "Opinion: \u201cI Could See CoreWeave Defaulting,\u201d and Nebius and IREN Too, per Ed Elson. Shareholders Rank Last",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-18T18:05:22+00:00",
-    "url": "https://www.tikr.com/blog/opinion-i-could-see-coreweave-defaulting-and-nebius-and-iren-too-per-ed-elson-shareholders-rank-last?ref=yahoofinance&tlnk=yf-261218-ch5vx8rp&.tsrc=rss"
-  },
-  {
-    "id": "n5c86e45fcc",
-    "headline": "What Could Go Wrong With Vistra Stock?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-18T17:19:11+00:00",
-    "url": "https://www.trefis.com/stock/vst/articles/636856/what-could-go-wrong-with-vistra-stock/2026-12-18?.tsrc=rss"
-  },
-  {
-    "id": "n5a86402691",
-    "headline": "CoreWeave Stock Is Down More Than 50% Since Joining the Nasdaq-100. Index Funds Must Sell It by December 21, But Demand Could Be 10x Supply.",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-18T16:16:11+00:00",
-    "url": "https://www.barchart.com/story/news/9351658/coreweave-stock-is-down-more-than-50-since-joining-the-nasdaq-100-index-funds-must-sell-it-by-december-21-but-demand-could-be-10x-supply?.tsrc=rss"
-  },
-  {
-    "id": "neb9ce30684",
-    "headline": "Why Did Bloom Energy Stock Jump Again?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-18T15:52:35+00:00",
-    "url": "https://www.trefis.com/stock/be/articles/636807/why-did-bloom-energy-stock-jump-again/2026-12-18?.tsrc=rss"
-  },
-  {
-    "id": "nc7aecacef5",
-    "headline": "Applied Digital's Stronger Lease Terms Tempered by Financing Costs, Share Dilution, Morgan Stanley Says",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-18T15:51:06+00:00",
-    "url": "https://finance.yahoo.com/technology/articles/applied-digital-apos-stronger-lease-155106136.html?.tsrc=rss"
-  },
-  {
-    "id": "n53b3087c0e",
-    "headline": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-18T15:22:03+00:00",
-    "url": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html?.tsrc=rss"
   }
 ]
