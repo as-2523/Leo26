@@ -1,19 +1,11 @@
 {
   "ticker": "LBRT",
-  "current_price": 12.53,
-  "prev_close": 12.6,
-  "day_change_pct": -0.56,
+  "current_price": 13.19,
+  "prev_close": 12.53,
+  "day_change_pct": 5.27,
   "week_52_high": 34.478,
   "week_52_low": 10.4,
   "history": [
-    {
-      "date": "2026-08-17",
-      "open": 21.8989,
-      "high": 22.0571,
-      "low": 21.5826,
-      "close": 21.9879,
-      "volume": 1944900
-    },
     {
       "date": "2026-08-18",
       "open": 21.7506,
@@ -720,13 +712,21 @@
     },
     {
       "date": "2026-12-22",
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "volume": 2569660
+      "open": 12.44,
+      "high": 12.62,
+      "low": 12.36,
+      "close": 12.53,
+      "volume": 2569700
+    },
+    {
+      "date": "2026-12-23",
+      "open": 12.32,
+      "high": 13.275,
+      "low": 12.28,
+      "close": 13.19,
+      "volume": 4441300
     }
   ],
-  "as_of": "2026-12-23T14:13:11.448734+00:00",
+  "as_of": "2026-12-24T14:14:39.737124+00:00",
   "stale": false
 }
