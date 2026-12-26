@@ -10,6 +10,16 @@
     "url": "https://www.fool.com/investing/2026/12/25/coreweave-is-down-over-20-in-2026-is-it-a-buy-for-2027-or-a-value-trap/?.tsrc=rss"
   },
   {
+    "id": "n13a22e9345",
+    "headline": "Investors Heavily Search Vistra Corp. (VST): Here is What You Need to Know",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-25T13:00:06+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-vistra-corp-130006974.html?.tsrc=rss"
+  },
+  {
     "id": "n5ebc59e0f6",
     "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
     "source": "Yahoo Finance",
@@ -488,15 +498,5 @@
     ],
     "ts": "2026-12-22T06:45:07+00:00",
     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss"
-  },
-  {
-    "id": "n432f4ea78b",
-    "headline": "CoreWeave Is Down 60% From Its May High. Cantor Fitzgerald Still Sees $104",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-22T05:56:44+00:00",
-    "url": "https://www.tikr.com/blog/coreweave-is-down-60-from-its-may-high-cantor-fitzgerald-still-sees-104?ref=yahoofinance&tlnk=yf-261222-p6f2jfqr&.tsrc=rss"
   }
 ]
