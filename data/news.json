@@ -1,5 +1,35 @@
 [
   {
+    "id": "n38ec7c0c8c",
+    "headline": "Jim Chanos Asks Why Any \u201cAI Business Wholly-Dependent\u201d on Nvidia Should Trade Above It. That\u2019s Bad News for CoreWeave",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-27T11:07:45+00:00",
+    "url": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss"
+  },
+  {
+    "id": "n25e1c49449",
+    "headline": "Long or Short, CoreWeave\u2019s Leveraged ETFs Crushed Everyone Who Held Them All of 2026",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-26T17:28:34+00:00",
+    "url": "https://247wallst.com/investing/2026/12/26/long-or-short-coreweaves-leveraged-etfs-crushed-everyone-who-held-them-all-of-2026/?.tsrc=rss"
+  },
+  {
+    "id": "n9072049c84",
+    "headline": "CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-26T15:03:54+00:00",
+    "url": "https://247wallst.com/investing/2026/12/26/coreweave-has-a-132-billion-revenue-backlog-how-much-could-that-be-worth-to-investors/?.tsrc=rss"
+  },
+  {
     "id": "n5bcd7162ee",
     "headline": "CoreWeave Is Down Over 20% in 2026. Is It a Buy for 2027 or a Value Trap?",
     "source": "Yahoo Finance",
@@ -468,35 +498,5 @@
     ],
     "ts": "2026-12-22T11:43:26+00:00",
     "url": "https://www.barchart.com/story/news/9392030/how-is-eqt-corporation-s-stock-performance-compared-to-other-energy-stocks?.tsrc=rss"
-  },
-  {
-    "id": "n4ff137129c",
-    "headline": "Company News for Dec 22, 2026",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-22T11:05:00+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-22-2026-110500289.html?.tsrc=rss"
-  },
-  {
-    "id": "n6974a756b2",
-    "headline": "Could Applied Digital Actually Climb 49%? Or Is UBS Totally Wrong?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-22T07:19:12+00:00",
-    "url": "https://www.tikr.com/blog/could-applied-digital-actually-climb-49-or-is-ubs-totally-wrong?ref=yahoofinance&tlnk=yf-261222-55g2jh6v&.tsrc=rss"
-  },
-  {
-    "id": "nd17367bf8e",
-    "headline": "NVDA, MU, SNDK, APLD Slide Overnight \u2014 China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-22T06:45:07+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss"
   }
 ]
