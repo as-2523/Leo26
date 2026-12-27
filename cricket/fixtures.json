@@ -1,21 +1,6 @@
 {
   "fixtures": [
     {
-      "id": "fx-1qqo4wl",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "South Africa Women",
-      "startTimeUtc": "2026-12-26T16:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "India Women tour of South Africa, 2026",
-      "seriesStartUtc": "2026-12-09T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-30T00:00:00.000Z",
-      "venue": "Willowmoore Park, Benoni",
-      "source": "cricapi"
-    },
-    {
       "id": "fx-1h3c0km",
       "teamId": "india-men",
       "teamName": "India Men",
@@ -257,9 +242,9 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-25T09:58:24.158Z",
-    "windowStart": "2026-12-25T00:00:00.000Z",
-    "windowEnd": "2027-06-25T00:00:00.000Z",
+    "generatedAt": "2026-12-27T09:54:17.838Z",
+    "windowStart": "2026-12-27T00:00:00.000Z",
+    "windowEnd": "2027-06-27T00:00:00.000Z",
     "sources": [
       {
         "id": "espn",
@@ -275,7 +260,7 @@
       {
         "id": "cricapi",
         "ok": true,
-        "count": 17
+        "count": 16
       },
       {
         "id": "manual",
