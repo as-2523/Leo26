@@ -1,19 +1,11 @@
 {
   "ticker": "PSIX",
-  "current_price": 35.91,
-  "prev_close": 36.17,
-  "day_change_pct": -0.72,
+  "current_price": 36.01,
+  "prev_close": 36.08,
+  "day_change_pct": -0.19,
   "week_52_high": 106.5,
   "week_52_low": 25.28,
   "history": [
-    {
-      "date": "2026-08-21",
-      "open": 37.06,
-      "high": 37.25,
-      "low": 35.7,
-      "close": 36.43,
-      "volume": 300500
-    },
     {
       "date": "2026-08-24",
       "open": 36.43,
@@ -721,12 +713,20 @@
     {
       "date": "2026-12-29",
       "open": 36.02,
-      "high": 36.585,
-      "low": 35.905,
-      "close": 35.91,
-      "volume": 11219
+      "high": 36.59,
+      "low": 35.59,
+      "close": 36.08,
+      "volume": 182600
+    },
+    {
+      "date": "2026-12-30",
+      "open": 36.15,
+      "high": 36.15,
+      "low": 36.01,
+      "close": 36.01,
+      "volume": 10282
     }
   ],
-  "as_of": "2026-12-29T15:20:19.776213+00:00",
+  "as_of": "2026-12-30T14:38:40.733355+00:00",
   "stale": false
 }
