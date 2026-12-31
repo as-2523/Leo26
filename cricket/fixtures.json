@@ -1,36 +1,6 @@
 {
   "fixtures": [
     {
-      "id": "fx-1qsse3c",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "South Africa Women",
-      "startTimeUtc": "2026-12-29T16:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "India Women tour of South Africa, 2026",
-      "seriesStartUtc": "2026-12-09T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-30T00:00:00.000Z",
-      "venue": "Senwes Park, Potchefstroom",
-      "source": "cricapi"
-    },
-    {
-      "id": "fx-1r9qflc",
-      "teamId": "india-women",
-      "teamName": "India Women",
-      "opponent": "South Africa Women",
-      "startTimeUtc": "2026-12-30T16:00:00.000Z",
-      "hasStartTime": true,
-      "format": "T20",
-      "formatLabel": "t20",
-      "series": "India Women tour of South Africa, 2026",
-      "seriesStartUtc": "2026-12-09T00:00:00.000Z",
-      "seriesEndUtc": "2026-12-30T00:00:00.000Z",
-      "venue": "Senwes Park, Potchefstroom",
-      "source": "cricapi"
-    },
-    {
       "id": "fx-1avkvy9",
       "teamId": "india-men",
       "teamName": "India Men",
@@ -227,9 +197,9 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T10:31:58.018Z",
-    "windowStart": "2026-12-29T00:00:00.000Z",
-    "windowEnd": "2027-06-29T00:00:00.000Z",
+    "generatedAt": "2026-12-31T10:19:13.229Z",
+    "windowStart": "2026-12-31T00:00:00.000Z",
+    "windowEnd": "2027-06-30T00:00:00.000Z",
     "sources": [
       {
         "id": "espn",
@@ -245,7 +215,7 @@
       {
         "id": "cricapi",
         "ok": true,
-        "count": 15
+        "count": 13
       },
       {
         "id": "manual",
@@ -255,12 +225,6 @@
     ],
     "usedFallback": false,
     "expectedSeries": [
-      {
-        "name": "Indian Softball Cricket League 2026",
-        "startUtc": "2026-11-25T00:00:00.000Z",
-        "endUtc": "2026-12-30T00:00:00.000Z",
-        "sourceUrl": "https://www.espncricinfo.com/search?query=Indian%20Softball%20Cricket%20League%202026"
-      },
       {
         "name": "ICC Under 19 Women's T20 World Cup 2027",
         "startUtc": "2027-01-21T00:00:00.000Z",
