@@ -1,5 +1,155 @@
 [
   {
+    "id": "n6a2eba2139",
+    "headline": "Wall Street Analysts Think Bloom Energy (BE) Is a Good Investment: Is It?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-31T13:30:03+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-bloom-133003641.html?.tsrc=rss"
+  },
+  {
+    "id": "nee6c3c86c5",
+    "headline": "Should You Trim Or Add To Your Applied Digital Position?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-31T12:00:15+00:00",
+    "url": "https://www.trefis.com/stock/apld/articles/640659/should-you-trim-or-add-to-your-applied-digital-position/2026-12-31?.tsrc=rss"
+  },
+  {
+    "id": "nf2bb925ac3",
+    "headline": "CoreWeave Can Still Borrow at \u201cMore Like 7 Percent,\u201d Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-31T11:05:26+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-can-still-borrow-at-more-like-7-percent-less-than-half-what-its-unsecured-bonds-yield-per-jim-lebenthal?ref=yahoofinance&tlnk=yf-261231-pjc8vhmv&.tsrc=rss"
+  },
+  {
+    "id": "n62b2a1750b",
+    "headline": "Opinion: \u201cMost of the Data Center Load Won\u2019t Show Up\u201d in 2027. That\u2019s a Problem for Constellation and Vistra",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-31T05:18:34+00:00",
+    "url": "https://www.tikr.com/blog/opinion-most-of-the-data-center-load-wont-show-up-in-2027-thats-a-problem-for-constellation-and-vistra?ref=yahoofinance&tlnk=yf-261231-566jhgwj&.tsrc=rss"
+  },
+  {
+    "id": "n7300134ef6",
+    "headline": "CRWV Stock Heads For December Win \u2014 CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-31T02:49:01+00:00",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB?.tsrc=rss"
+  },
+  {
+    "id": "ne65fd45684",
+    "headline": "Vistra Is Down 14% in a Year. What Will It Take to Get VST Stock Back to $160?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-31T00:20:21+00:00",
+    "url": "https://www.tikr.com/blog/vistra-is-down-14-in-a-year-what-will-it-take-to-get-vst-stock-back-to-160?ref=yahoofinance&tlnk=yf-261231-hc4jqccq&.tsrc=rss"
+  },
+  {
+    "id": "n9ca1cbf59a",
+    "headline": "Applied Digital Is the Real Winner in CoreWeave\u2019s Takeover Talk. Here\u2019s the $11 Billion Reason",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-30T21:20:38+00:00",
+    "url": "https://www.tikr.com/blog/applied-digital-is-the-real-winner-in-coreweaves-takeover-talk-heres-the-11-billion-reason?ref=yahoofinance&tlnk=yf-261230-4j82vv6g&.tsrc=rss"
+  },
+  {
+    "id": "n57d89e9aef",
+    "headline": "Applied Digital (APLD) Stock May Trade At A Premium To Sales",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-30T21:08:53+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-stock-may-210853520.html?.tsrc=rss"
+  },
+  {
+    "id": "n62407bd6f5",
+    "headline": "Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-30T17:51:23+00:00",
+    "url": "https://www.tikr.com/blog/applied-digital-is-down-59-in-2026-while-hut-8-is-up-10-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-5vqhrvr3&.tsrc=rss"
+  },
+  {
+    "id": "n64deb69e1b",
+    "headline": "EQT (EQT) Stock Could Be Cheap At Today\u2019s Earnings Price",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "EQT"
+    ],
+    "ts": "2026-12-30T17:10:03+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/eqt-eqt-stock-could-cheap-171003695.html?.tsrc=rss"
+  },
+  {
+    "id": "n4da345e317",
+    "headline": "Solaris Energy Infrastructure (SEI) Repurchased on Rising AI Data Center Energy Demand",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SEI"
+    ],
+    "ts": "2026-12-30T16:44:54+00:00",
+    "url": "https://finance.yahoo.com/energy/articles/solaris-energy-infrastructure-sei-repurchased-164454262.html?.tsrc=rss"
+  },
+  {
+    "id": "n1a45732af2",
+    "headline": "GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-30T15:05:01+00:00",
+    "url": "https://www.fool.com/investing/2026/12/30/ge-vernova-vs-vistra-which-power-stock-should-you-buy-for-2027/?.tsrc=rss"
+  },
+  {
+    "id": "n9360bc9ad9",
+    "headline": "Bloom Energy's Cash, Not Its Price, Is The Warning",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-30T15:00:13+00:00",
+    "url": "https://www.trefis.com/stock/be/articles/640388/bloom-energy-s-cash-not-its-price-is-the-warning/2026-12-30?.tsrc=rss"
+  },
+  {
+    "id": "ne1aa6452f3",
+    "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-30T14:50:53+00:00",
+    "url": "https://www.tikr.com/blog/coreweave-could-become-a-microsoft-takeover-target-near-build-cost-its-62-billion-of-debt-is-the-catch?ref=yahoofinance&tlnk=yf-261230-5ghpmqfj&.tsrc=rss"
+  },
+  {
+    "id": "n7293057afb",
+    "headline": "CEG vs. VST: Which Nuclear Power Stock Has More Room to Run in 2027?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-30T14:23:00+00:00",
+    "url": "https://finance.yahoo.com/energy/articles/ceg-vs-vst-nuclear-power-142300923.html?.tsrc=rss"
+  },
+  {
     "id": "ne1e368082c",
     "headline": "Bloom Energy\u2019s $4.6 Billion Revenue Target Could Change Its Stock Outlook",
     "source": "Yahoo Finance",
@@ -348,155 +498,5 @@
     ],
     "ts": "2026-12-28T13:20:23+00:00",
     "url": "https://www.trefis.com/stock/crwv/articles/638992/what-s-the-best-case-for-coreweave-stock/2026-12-28?.tsrc=rss"
-  },
-  {
-    "id": "n0c34888713",
-    "headline": "Own Applied Digital? Your Stock Rides On Its Lenders",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-28T13:20:23+00:00",
-    "url": "https://www.trefis.com/stock/apld/articles/638991/own-applied-digital-your-stock-rides-on-its-lenders/2026-12-28?.tsrc=rss"
-  },
-  {
-    "id": "n421da12910",
-    "headline": "3 Top-Ranked Energy Stocks to Buy for Potential Gains in 2027",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "SEI"
-    ],
-    "ts": "2026-12-28T12:52:00+00:00",
-    "url": "https://finance.yahoo.com/energy/articles/3-top-ranked-energy-stocks-125200933.html?.tsrc=rss"
-  },
-  {
-    "id": "nfbd45c1f51",
-    "headline": "Mizuho\u2019s Klein shares his top tech stock picks and avoids for 2027",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-28T12:24:04+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html?.tsrc=rss"
-  },
-  {
-    "id": "n66b73d02dd",
-    "headline": "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-28T12:20:02+00:00",
-    "url": "https://www.fool.com/investing/2026/12/28/prediction-vistras-amazon-deal-could-start-changing-the-story-in-2027/?.tsrc=rss"
-  },
-  {
-    "id": "ne8b8fba140",
-    "headline": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-28T09:04:57+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91?.tsrc=rss"
-  },
-  {
-    "id": "ncfb710b34f",
-    "headline": "\u201cAt Least Four Neocloud Acquisitions\u201d Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-27T18:06:27+00:00",
-    "url": "https://www.tikr.com/blog/at-least-four-neocloud-acquisitions-are-coming-in-2027-per-semianalysis-so-where-does-that-leave-nebius-and-iren?ref=yahoofinance&tlnk=yf-261227-j66cf33r&.tsrc=rss"
-  },
-  {
-    "id": "n179c27bc90",
-    "headline": "SpaceX\u2019s 13 GW Compute Plan Is Good News for Bloom Energy. Here\u2019s the Number That Matters",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-27T17:20:24+00:00",
-    "url": "https://www.tikr.com/blog/spacexs-13-gw-compute-plan-is-good-news-for-bloom-energy-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261227-vrxhhrff&.tsrc=rss"
-  },
-  {
-    "id": "n38ec7c0c8c",
-    "headline": "Jim Chanos Asks Why Any \u201cAI Business Wholly-Dependent\u201d on Nvidia Should Trade Above It. That\u2019s Bad News for CoreWeave",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-27T11:07:45+00:00",
-    "url": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss"
-  },
-  {
-    "id": "n25e1c49449",
-    "headline": "Long or Short, CoreWeave\u2019s Leveraged ETFs Crushed Everyone Who Held Them All of 2026",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-26T17:28:34+00:00",
-    "url": "https://247wallst.com/investing/2026/12/26/long-or-short-coreweaves-leveraged-etfs-crushed-everyone-who-held-them-all-of-2026/?.tsrc=rss"
-  },
-  {
-    "id": "n9072049c84",
-    "headline": "CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-26T15:03:54+00:00",
-    "url": "https://247wallst.com/investing/2026/12/26/coreweave-has-a-132-billion-revenue-backlog-how-much-could-that-be-worth-to-investors/?.tsrc=rss"
-  },
-  {
-    "id": "n5bcd7162ee",
-    "headline": "CoreWeave Is Down Over 20% in 2026. Is It a Buy for 2027 or a Value Trap?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-25T13:04:01+00:00",
-    "url": "https://www.fool.com/investing/2026/12/25/coreweave-is-down-over-20-in-2026-is-it-a-buy-for-2027-or-a-value-trap/?.tsrc=rss"
-  },
-  {
-    "id": "n13a22e9345",
-    "headline": "Investors Heavily Search Vistra Corp. (VST): Here is What You Need to Know",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-12-25T13:00:06+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-vistra-corp-130006974.html?.tsrc=rss"
-  },
-  {
-    "id": "n5ebc59e0f6",
-    "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-25T12:37:48+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss"
-  },
-  {
-    "id": "nc1b3b10ab8",
-    "headline": "CoreWeave\u2019s Capacity Is \u201c3x More Than Every Neocloud Combined,\u201d Cantor Says. Scale Should Help It Win the Financing Squeeze",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-25T12:17:55+00:00",
-    "url": "https://www.tikr.com/blog/coreweaves-capacity-is-3x-more-than-every-neocloud-combined-cantor-says-scale-should-help-it-win-the-financing-squeeze?ref=yahoofinance&tlnk=yf-261225-xw265xjm&.tsrc=rss"
-  },
-  {
-    "id": "nf906469fc6",
-    "headline": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-24T22:36:22+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt?.tsrc=rss"
   }
 ]
