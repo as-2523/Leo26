@@ -1,5 +1,95 @@
 [
   {
+    "id": "ncd0cda9f6c",
+    "headline": "AI Compute Demand Outpaces Supply \u201cby About 50% Annually.\u201d That\u2019s Great News for Nvidia",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2027-01-01T14:06:35+00:00",
+    "url": "https://www.tikr.com/blog/ai-compute-demand-outpaces-supply-by-about-50-annually-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-xphhrf7f&.tsrc=rss"
+  },
+  {
+    "id": "n21406919fd",
+    "headline": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%\u2014Retail Bought the Wrong Side of the Data Center",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2027-01-01T13:59:52+00:00",
+    "url": "https://247wallst.com/investing/2027/01/01/one-stock-surged-464-on-ai-memory-while-coreweave-bled-28-retail-bought-the-wrong-side-of-the-data-center/?.tsrc=rss"
+  },
+  {
+    "id": "n89313a274a",
+    "headline": "\u201cSingle Best Long Idea\u201d for 2027: Bloom Energy Ripped 137% in 2026. Is It Too Late to Buy?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2027-01-01T13:37:20+00:00",
+    "url": "https://www.tikr.com/blog/single-best-long-idea-for-2027-bloom-energy-ripped-137-in-2026-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-270101-8c4g49h9&.tsrc=rss"
+  },
+  {
+    "id": "nec8cb32e2f",
+    "headline": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2027-01-01T13:37:02+00:00",
+    "url": "https://247wallst.com/investing/2027/01/01/the-nasdaq-100-just-dumped-coreweave-and-smart-money-quietly-rotated-into-profitable-ai-software-instead/?.tsrc=rss"
+  },
+  {
+    "id": "n522b04c68a",
+    "headline": "Here's Why Bloom Energy (BE) Fell More Than Broader Market",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-31T22:00:04+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-bloom-energy-fell-220004229.html?.tsrc=rss"
+  },
+  {
+    "id": "n0f00669448",
+    "headline": "CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-31T18:07:48+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-looks-bargain-180748477.html?.tsrc=rss"
+  },
+  {
+    "id": "n3a58c7207e",
+    "headline": "\u2018Big Short\u2019 Investor Steve Eisman Warned CoreWeave Could Go Bankrupt. Today the Stock Is Sliding 4%, Deepening Its 28% Loss for 2026",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-31T16:51:54+00:00",
+    "url": "https://247wallst.com/investing/2026/12/31/big-short-investor-steve-eisman-warned-coreweave-could-go-bankrupt-today-the-stock-is-sliding-4-deepening-its-28-loss-for-2026/?.tsrc=rss"
+  },
+  {
+    "id": "nd36b7d1d47",
+    "headline": "Why Applied Digital's Real Test Is In January",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-31T16:35:35+00:00",
+    "url": "https://www.trefis.com/stock/apld/articles/640806/why-applied-digital-s-real-test-is-in-january/2026-12-31?.tsrc=rss"
+  },
+  {
+    "id": "n3092c49ca1",
+    "headline": "Analysts Estimate Applied Digital Corporation (APLD) to Report a Decline in Earnings: What to Look Out for",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "APLD"
+    ],
+    "ts": "2026-12-31T14:00:02+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/analysts-estimate-applied-digital-corporation-140002583.html?.tsrc=rss"
+  },
+  {
     "id": "n6a2eba2139",
     "headline": "Wall Street Analysts Think Bloom Energy (BE) Is a Good Investment: Is It?",
     "source": "Yahoo Finance",
@@ -8,6 +98,16 @@
     ],
     "ts": "2026-12-31T13:30:03+00:00",
     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-bloom-133003641.html?.tsrc=rss"
+  },
+  {
+    "id": "n1b01a97f41",
+    "headline": "Amazon\u2019s 20-Year Nuclear Deal Could Make This Energy Stock the Next Big Winner",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-31T12:30:03+00:00",
+    "url": "https://www.barchart.com/story/news/9492015/amazons-20-year-nuclear-deal-could-make-this-energy-stock-the-next-big-winner?.tsrc=rss"
   },
   {
     "id": "nee6c3c86c5",
@@ -398,105 +498,5 @@
     ],
     "ts": "2026-12-28T18:15:11+00:00",
     "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html?.tsrc=rss"
-  },
-  {
-    "id": "ne881fed8fa",
-    "headline": "Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-28T17:35:01+00:00",
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/28/bloom-energy-vs-vistra-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss"
-  },
-  {
-    "id": "n9d04fa5272",
-    "headline": "Is Solaris Energy Infrastructure, Inc. (SEI) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "SEI"
-    ],
-    "ts": "2026-12-28T16:45:01+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/solaris-energy-infrastructure-inc-sei-164501168.html?.tsrc=rss"
-  },
-  {
-    "id": "nc88c06d4d4",
-    "headline": "APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-12-28T15:49:00+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/apld-expands-power-access-gain-154900742.html?.tsrc=rss"
-  },
-  {
-    "id": "n00170ea53a",
-    "headline": "Bloom Energy stock outlook for 2027: bull case, bear case, and peer comparison",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-28T15:24:51+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-outlook-2027-152451165.html?.tsrc=rss"
-  },
-  {
-    "id": "n3b4db59379",
-    "headline": "Mizuho\u2019s Jordan Klein Named Bloom Energy His Top Long Idea for 2027. The Stock Has Already Surged 142% This Year",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-12-28T14:50:40+00:00",
-    "url": "https://247wallst.com/investing/2026/12/28/mizuhos-jordan-klein-named-bloom-energy-his-top-long-idea-for-2027-the-stock-has-already-surged-142-this-year/?.tsrc=rss"
-  },
-  {
-    "id": "n3cb75455fa",
-    "headline": "Wall Street Expects CoreWeave Stock to Jump 58% by the End of 2027. Can It Really Deliver?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-28T14:32:01+00:00",
-    "url": "https://www.fool.com/investing/2026/12/28/wall-street-expects-coreweave-stock-to-jump-58-by-the-end-of-2027-can-it-really-deliver/?.tsrc=rss"
-  },
-  {
-    "id": "n551c6176c0",
-    "headline": "5 Major Energy M&A Deals of 2026 and What Lies Ahead in 2027",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "EQT"
-    ],
-    "ts": "2026-12-28T14:14:00+00:00",
-    "url": "https://finance.yahoo.com/energy/articles/5-major-energy-m-deals-141400354.html?.tsrc=rss"
-  },
-  {
-    "id": "n94b996abe3",
-    "headline": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-28T14:12:09+00:00",
-    "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/?.tsrc=rss"
-  },
-  {
-    "id": "n4c79bcafa3",
-    "headline": "CoreWeave's Interest Bill Is Set to Top $1 Billion a Quarter as Shares Fall",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-28T13:27:58+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-interest-bill-set-top-132758680.html?.tsrc=rss"
-  },
-  {
-    "id": "nd38769e584",
-    "headline": "What's The Best Case For CoreWeave Stock?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-12-28T13:20:23+00:00",
-    "url": "https://www.trefis.com/stock/crwv/articles/638992/what-s-the-best-case-for-coreweave-stock/2026-12-28?.tsrc=rss"
   }
 ]

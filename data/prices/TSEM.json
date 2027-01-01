@@ -1,8 +1,8 @@
 {
   "ticker": "TSEM",
-  "current_price": 124.895,
+  "current_price": 125.28,
   "prev_close": 127.83,
-  "day_change_pct": -2.3,
+  "day_change_pct": -1.99,
   "week_52_high": 319.94,
   "week_52_low": 108.43,
   "history": [
@@ -721,12 +721,12 @@
     {
       "date": "2026-12-31",
       "open": 125.0,
-      "high": 126.19,
-      "low": 124.38,
-      "close": 124.895,
-      "volume": 148572
+      "high": 126.4,
+      "low": 123.31,
+      "close": 125.28,
+      "volume": 1242200
     }
   ],
-  "as_of": "2026-12-31T14:49:13.282555+00:00",
+  "as_of": "2027-01-01T15:15:38.598248+00:00",
   "stale": false
 }
