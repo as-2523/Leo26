@@ -197,9 +197,9 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T10:19:13.229Z",
-    "windowStart": "2026-12-31T00:00:00.000Z",
-    "windowEnd": "2027-06-30T00:00:00.000Z",
+    "generatedAt": "2027-01-01T10:46:41.019Z",
+    "windowStart": "2027-01-01T00:00:00.000Z",
+    "windowEnd": "2027-07-01T00:00:00.000Z",
     "sources": [
       {
         "id": "espn",
